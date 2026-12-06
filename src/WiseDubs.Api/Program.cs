@@ -1,6 +1,9 @@
 using Npgsql;
 using System.Text.Json.Serialization;
+using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Routing;
+using Microsoft.AspNetCore.Identity;
+using WiseDubs.Api.Accounts;
 using WiseDubs.Api.Listings;
 
 var password = Environment.GetEnvironmentVariable("DB_PASSWORD");
@@ -31,8 +34,17 @@ builder.WebHost.ConfigureKestrel(options => options.Limits.MaxRequestBodySize = 
 builder.Services.ConfigureHttpJsonOptions(options =>
     options.SerializerOptions.UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow);
 builder.Services.Configure<RouteHandlerOptions>(options => options.ThrowOnBadRequest = true);
-builder.Services.AddAuthentication();
+builder.Services.AddAuthentication(options =>
+    {
+        options.DefaultScheme = Tokens.Scheme;
+    })
+    .AddScheme<AuthenticationSchemeOptions, SessionAuthenticationHandler>(Tokens.Scheme, _ => { });
+builder.Services.AddSingleton(new PasswordHasher<object>(Microsoft.Extensions.Options.Options.Create(new PasswordHasherOptions
+{
+    IterationCount = 220_000
+})));
 builder.Services.AddScoped<ListingStore>();
+builder.Services.AddScoped<AccountStore>();
 builder.Logging.ClearProviders();
 builder.Logging.AddSimpleConsole(options =>
 {
@@ -48,6 +60,7 @@ var app = builder.Build();
 try
 {
     using var scope = app.Services.CreateScope();
+    await scope.ServiceProvider.GetRequiredService<AccountStore>().InitializeAsync();
     await scope.ServiceProvider.GetRequiredService<ListingStore>().InitializeAsync();
 }
 catch (Exception)
@@ -76,6 +89,7 @@ app.Use(async (context, next) =>
     }
 });
 app.UseAuthentication();
+app.MapAuth();
 app.MapListings();
 app.MapGet("/health", async (HttpContext context, NpgsqlDataSource dataSource) =>
 {
