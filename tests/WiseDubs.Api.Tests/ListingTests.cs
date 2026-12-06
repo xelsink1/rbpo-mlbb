@@ -8,6 +8,7 @@ using Xunit;
 
 namespace WiseDubs.Api.Tests;
 
+[Collection("DatabaseSuite")]
 public sealed class ListingTests : IClassFixture<ListingApp>
 {
     private readonly ListingApp app;

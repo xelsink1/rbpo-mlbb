@@ -13,7 +13,7 @@ services:
     depends_on:
       db:
         condition: service_healthy
-    command: ["sh", "-c", "dotnet restore tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --locked-mode && dotnet test tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --no-restore -c Release --logger 'trx;LogFileName=m1-tests.trx' --results-directory artifacts/tests"]
+    command: ["sh", "-c", "dotnet restore tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --locked-mode && dotnet test tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --no-restore -c Release --logger 'trx;LogFileName=tests.trx' --results-directory artifacts/tests"]
   db:
     image: postgres:17.11-bookworm@sha256:639ab7ceb90e13123085b741fb31ef493fba25463002f6da665352e7b534b652
     environment:
