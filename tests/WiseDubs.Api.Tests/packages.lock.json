@@ -2,19 +2,6 @@
   "version": 1,
   "dependencies": {
     "net10.0": {
-      "Microsoft.AspNetCore.Cryptography.Internal": {
-        "type": "Transitive",
-        "resolved": "10.0.12",
-        "contentHash": "FFf+3D4u3YlJpnAPkqX+GU0UlE2k7JEUis2a2oSof5VTxFILFM5CZ6rOHTADzFEHAkPi6xE65Bqb8D22UgY5uA=="
-      },
-      "Microsoft.AspNetCore.Cryptography.KeyDerivation": {
-        "type": "Transitive",
-        "resolved": "10.0.12",
-        "contentHash": "+qI+AuwdhSVaE78B5w/rYoJgl1Rh6pey9DxNEefyFY7b5WAJq/8Q/Jb3+IdRICWYsWe2L7EeNUT+giXGYQGtQw==",
-        "dependencies": {
-          "Microsoft.AspNetCore.Cryptography.Internal": "10.0.12"
-        }
-      },
       "Microsoft.AspNetCore.Mvc.Testing": {
         "type": "Direct",
         "requested": "[10.0.12, )",
@@ -242,17 +229,6 @@
           "Microsoft.Extensions.Logging.Abstractions": "10.0.12"
         }
       },
-      "Microsoft.Extensions.Identity.Core": {
-        "type": "Transitive",
-        "resolved": "10.0.12",
-        "contentHash": "ycDtk2DucXlVaV+n3ZYk/UJd5lHUtjyseHxf6vDbrq9dQt8KI5VvxlwQxfIYXMCTpZS8wWX2T9mh1EcPXZYVyg==",
-        "dependencies": {
-          "Microsoft.AspNetCore.Cryptography.KeyDerivation": "10.0.12",
-          "Microsoft.Extensions.Diagnostics": "10.0.12",
-          "Microsoft.Extensions.Logging": "10.0.12",
-          "Microsoft.Extensions.Options": "10.0.12"
-        }
-      },
       "Microsoft.Extensions.Logging": {
         "type": "Transitive",
         "resolved": "10.0.12",
@@ -433,7 +409,6 @@
       "wisedubs.api": {
         "type": "Project",
         "dependencies": {
-          "Microsoft.Extensions.Identity.Core": "[10.0.12, )",
           "Npgsql": "[10.0.3, )"
         }
       }
