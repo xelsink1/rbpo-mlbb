@@ -9,3 +9,6 @@ src/WiseDubs.Api/**
 !src/WiseDubs.Api/WiseDubs.Api.csproj
 !src/WiseDubs.Api/packages.lock.json
 !Dockerfile
+
+!src/WiseDubs.Api/Accounts/
+!src/WiseDubs.Api/Accounts/*.cs
