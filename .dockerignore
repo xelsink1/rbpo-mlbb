@@ -12,3 +12,6 @@ src/WiseDubs.Api/**
 
 !src/WiseDubs.Api/Accounts/
 !src/WiseDubs.Api/Accounts/*.cs
+
+!src/WiseDubs.Api/Bookings/
+!src/WiseDubs.Api/Bookings/*.cs

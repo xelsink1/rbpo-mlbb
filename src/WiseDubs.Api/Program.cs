@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Routing;
 using Microsoft.AspNetCore.Identity;
 using WiseDubs.Api.Accounts;
+using WiseDubs.Api.Bookings;
 using WiseDubs.Api.Listings;
 
 var password = Environment.GetEnvironmentVariable("DB_PASSWORD");
@@ -45,6 +46,7 @@ builder.Services.AddSingleton(new PasswordHasher<object>(Microsoft.Extensions.Op
 })));
 builder.Services.AddScoped<ListingStore>();
 builder.Services.AddScoped<AccountStore>();
+builder.Services.AddScoped<BookingStore>();
 builder.Logging.ClearProviders();
 builder.Logging.AddSimpleConsole(options =>
 {
@@ -62,6 +64,7 @@ try
     using var scope = app.Services.CreateScope();
     await scope.ServiceProvider.GetRequiredService<AccountStore>().InitializeAsync();
     await scope.ServiceProvider.GetRequiredService<ListingStore>().InitializeAsync();
+    await scope.ServiceProvider.GetRequiredService<BookingStore>().InitializeAsync();
 }
 catch (Exception)
 {
@@ -91,6 +94,7 @@ app.Use(async (context, next) =>
 app.UseAuthentication();
 app.MapAuth();
 app.MapListings();
+app.MapBookings();
 app.MapGet("/health", async (HttpContext context, NpgsqlDataSource dataSource) =>
 {
     using var deadline = CancellationTokenSource.CreateLinkedTokenSource(context.RequestAborted);
