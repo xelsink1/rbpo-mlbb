@@ -1,0 +1,42 @@
+[
+ {
+  "RuleID": "generic-api-key",
+  "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "StartLine": 75,
+  "EndLine": 75,
+  "StartColumn": 24,
+  "EndColumn": 111,
+  "Match": "WiseDubs.Api.csproj\": \"REDACTED\"",
+  "Secret": "REDACTED",
+  "File": "/src/evidence/m1/run-info.json",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.8703642,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "/src/evidence/m1/run-info.json:generic-api-key:75"
+ },
+ {
+  "RuleID": "generic-api-key",
+  "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "StartLine": 79,
+  "EndLine": 79,
+  "StartColumn": 32,
+  "EndColumn": 125,
+  "Match": "WiseDubs.Api.Tests.csproj\": \"REDACTED\"",
+  "Secret": "REDACTED",
+  "File": "/src/evidence/m1/run-info.json",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.8395178,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "/src/evidence/m1/run-info.json:generic-api-key:79"
+ }
+]

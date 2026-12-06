@@ -3,7 +3,9 @@
 src/**
 !src/WiseDubs.Api/
 src/WiseDubs.Api/**
-!src/WiseDubs.Api/Program.cs
+!src/WiseDubs.Api/*.cs
+!src/WiseDubs.Api/Listings/
+!src/WiseDubs.Api/Listings/*.cs
 !src/WiseDubs.Api/WiseDubs.Api.csproj
 !src/WiseDubs.Api/packages.lock.json
 !Dockerfile

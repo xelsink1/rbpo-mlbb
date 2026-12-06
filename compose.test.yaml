@@ -1,0 +1,32 @@
+name: wisedubs-listings-tests
+services:
+  tests:
+    image: mcr.microsoft.com/dotnet/sdk:10.0.401@sha256:e70cdb7f80b0348f5cb85f19a8f670fca061f033d57eed12fa003d58b0e06317
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    environment:
+      DB_HOST: db
+      DB_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD for the isolated test database}"
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      DOTNET_NOLOGO: "1"
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh", "-c", "dotnet restore tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --locked-mode && dotnet test tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --no-restore -c Release --logger 'trx;LogFileName=m1-tests.trx' --results-directory artifacts/tests"]
+  db:
+    image: postgres:17.11-bookworm@sha256:639ab7ceb90e13123085b741fb31ef493fba25463002f6da665352e7b534b652
+    environment:
+      POSTGRES_DB: wisedubs
+      POSTGRES_USER: wisedubs
+      POSTGRES_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD for the isolated test database}"
+    volumes:
+      - test-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "wisedubs", "-d", "wisedubs"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+      start_period: 10s
+volumes:
+  test-db-data:

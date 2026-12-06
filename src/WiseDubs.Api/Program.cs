@@ -1,4 +1,7 @@
 using Npgsql;
+using System.Text.Json.Serialization;
+using Microsoft.AspNetCore.Routing;
+using WiseDubs.Api.Listings;
 
 var password = Environment.GetEnvironmentVariable("DB_PASSWORD");
 if (string.IsNullOrWhiteSpace(password) || password == "CHANGE_ME")
@@ -9,7 +12,7 @@ if (string.IsNullOrWhiteSpace(password) || password == "CHANGE_ME")
 
 var connection = new NpgsqlConnectionStringBuilder
 {
-    Host = "db",
+    Host = Environment.GetEnvironmentVariable("DB_HOST") ?? "db",
     Port = 5432,
     Database = "wisedubs",
     Username = "wisedubs",
@@ -24,6 +27,12 @@ var connection = new NpgsqlConnectionStringBuilder
 };
 
 var builder = WebApplication.CreateSlimBuilder(args);
+builder.WebHost.ConfigureKestrel(options => options.Limits.MaxRequestBodySize = 64 * 1024);
+builder.Services.ConfigureHttpJsonOptions(options =>
+    options.SerializerOptions.UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow);
+builder.Services.Configure<RouteHandlerOptions>(options => options.ThrowOnBadRequest = true);
+builder.Services.AddAuthentication();
+builder.Services.AddScoped<ListingStore>();
 builder.Logging.ClearProviders();
 builder.Logging.AddSimpleConsole(options =>
 {
@@ -36,6 +45,38 @@ builder.Logging.AddFilter("Npgsql", LogLevel.None);
 builder.Services.AddSingleton(_ => NpgsqlDataSource.Create(connection.ConnectionString));
 
 var app = builder.Build();
+try
+{
+    using var scope = app.Services.CreateScope();
+    await scope.ServiceProvider.GetRequiredService<ListingStore>().InitializeAsync();
+}
+catch (Exception)
+{
+    app.Logger.LogError("operation=database_setup result=unavailable");
+    return 1;
+}
+
+app.Use(async (context, next) =>
+{
+    context.Response.Headers.CacheControl = "no-store";
+    try
+    {
+        await next(context);
+    }
+    catch (BadHttpRequestException)
+    {
+        context.Response.StatusCode = 400;
+        await context.Response.WriteAsJsonAsync(new { error = "invalid_request" });
+    }
+    catch (Exception)
+    {
+        app.Logger.LogWarning("operation=request result=unavailable request_id={RequestId}", context.TraceIdentifier);
+        context.Response.StatusCode = 503;
+        await context.Response.WriteAsJsonAsync(new { error = "unavailable" });
+    }
+});
+app.UseAuthentication();
+app.MapListings();
 app.MapGet("/health", async (HttpContext context, NpgsqlDataSource dataSource) =>
 {
     using var deadline = CancellationTokenSource.CreateLinkedTokenSource(context.RequestAborted);
@@ -76,3 +117,5 @@ static async Task<bool> CheckDatabaseAsync(NpgsqlDataSource source, Cancellation
         return false;
     }
 }
+
+public partial class Program { }

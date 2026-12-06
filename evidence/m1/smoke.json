@@ -1,0 +1,34 @@
+{
+  "image_id": "sha256:be870adec50bf1ebfaea91fb64aefd059d391a018e0856f274803b7f21866c32",
+  "checks": [
+    {
+      "check": "container_health",
+      "status": 200
+    },
+    {
+      "check": "anonymous",
+      "status": 401
+    },
+    {
+      "check": "forged_test_header",
+      "status": 401
+    },
+    {
+      "check": "unknown_bearer",
+      "status": 401
+    },
+    {
+      "check": "port_bindings",
+      "api_host": "127.0.0.1",
+      "database_published": false
+    },
+    {
+      "check": "database_stop",
+      "status": 503
+    },
+    {
+      "check": "database_recovery",
+      "status": 200
+    }
+  ]
+}
