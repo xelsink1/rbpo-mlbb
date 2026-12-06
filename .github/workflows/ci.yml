@@ -1,0 +1,83 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgres:17.11-bookworm@sha256:639ab7ceb90e13123085b741fb31ef493fba25463002f6da665352e7b534b652
+        env:
+          POSTGRES_DB: wisedubs
+          POSTGRES_USER: wisedubs
+          POSTGRES_PASSWORD: wisedubs-ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U wisedubs -d wisedubs"
+          --health-interval 2s
+          --health-timeout 3s
+          --health-retries 30
+    env:
+      DB_HOST: localhost
+      DB_PASSWORD: wisedubs-ci
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      DOTNET_NOLOGO: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet restore src/WiseDubs.Api/WiseDubs.Api.csproj --locked-mode
+      - run: dotnet restore tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --locked-mode
+      - run: dotnet build WiseDubs.sln --no-restore -c Release
+      - run: dotnet test tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --no-build -c Release --logger "trx;LogFileName=tests.trx" --results-directory artifacts/tests
+      - run: echo "${GITHUB_SHA}" > artifacts/tests/commit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results-${{ github.sha }}
+          path: artifacts/tests
+      - run: sh scripts/check-security.sh
+        env:
+          SECURITY_REPORT_DIR: ${{ github.workspace }}/artifacts/security
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: security-reports-${{ github.sha }}
+          path: artifacts/security
+      - run: docker build -t wisedubs-api:${{ github.sha }} .
+      - run: echo "wisedubs-api:${{ github.sha }}" > artifacts/image-ref.txt
+      - name: Dependency SCA of repository manifests
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          scanners: vuln
+          format: json
+          output: artifacts/deps-trivy.json
+      - name: Runtime image scan
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: wisedubs-api:${{ github.sha }}
+          format: json
+          output: artifacts/image-trivy.json
+      - name: SBOM of runtime image
+        uses: anchore/sbom-action@v0
+        with:
+          image: wisedubs-api:${{ github.sha }}
+          format: spdx-json
+          artifact-name: sbom-image-${{ github.sha }}.spdx.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sca-sbom-${{ github.sha }}
+          path: |
+            artifacts/deps-trivy.json
+            artifacts/image-trivy.json
+            artifacts/image-ref.txt
