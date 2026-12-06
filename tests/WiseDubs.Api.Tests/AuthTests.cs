@@ -326,7 +326,7 @@ public sealed class AuthTests : IAsyncLifetime, IClassFixture<AuthApp>
         using var creator = Client();
         using var created = await Register(creator, Email);
         Assert.Equal(HttpStatusCode.Created, created.StatusCode);
-        await InsertEventsAsync(9, "register", null, null, "1 minute");
+        await InsertEventsAsync(8, "register", null, null, "1 minute");
         using var tenth = Client();
         using var tenthResponse = await Register(tenth, "tenth.person@example.test");
         Assert.Equal(HttpStatusCode.Created, tenthResponse.StatusCode);
