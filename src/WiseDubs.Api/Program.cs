@@ -2,7 +2,7 @@ using Npgsql;
 using System.Text.Json.Serialization;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Routing;
-using Microsoft.Extensions.Identity.Core;
+using Microsoft.AspNetCore.Identity;
 using WiseDubs.Api.Accounts;
 using WiseDubs.Api.Listings;
 
@@ -39,10 +39,10 @@ builder.Services.AddAuthentication(options =>
         options.DefaultScheme = Tokens.Scheme;
     })
     .AddScheme<AuthenticationSchemeOptions, SessionAuthenticationHandler>(Tokens.Scheme, _ => { });
-builder.Services.AddSingleton(new PasswordHasher<object>(new PasswordHasherOptions
+builder.Services.AddSingleton(new PasswordHasher<object>(Microsoft.Extensions.Options.Options.Create(new PasswordHasherOptions
 {
     IterationCount = 220_000
-}));
+})));
 builder.Services.AddScoped<ListingStore>();
 builder.Services.AddScoped<AccountStore>();
 builder.Logging.ClearProviders();

@@ -1,7 +1,7 @@
 using System.Buffers.Text;
 using System.Data;
 using System.Security.Cryptography;
-using Microsoft.Extensions.Identity.Core;
+using Microsoft.AspNetCore.Identity;
 using Npgsql;
 using NpgsqlTypes;
 
@@ -94,7 +94,6 @@ public sealed class AccountStore
             && await CountEventsAsync(connection, transaction, ip, "login", from, now, cancellationToken) < IpLoginLimit)
         {
             await transaction.SaveAsync(Subject, cancellationToken);
-            try
             {
                 string? storedHash = null;
                 Guid accountId = Guid.Empty;

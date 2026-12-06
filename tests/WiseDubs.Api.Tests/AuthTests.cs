@@ -7,23 +7,24 @@ using Xunit;
 namespace WiseDubs.Api.Tests;
 
 [Collection("DatabaseSuite")]
-public sealed class AuthTests : IAsyncLifetime
+public sealed class AuthTests : IAsyncLifetime, IClassFixture<AuthApp>
 {
     private const string Password = "correct-horse-battery";
     private const string Email = "student.one@example.test";
 
     private readonly AuthApp app;
 
-    public AuthTests(DatabaseCollection database)
+    public AuthTests(AuthApp database)
     {
-        app = database.App;
+        app = database;
     }
 
     public async Task InitializeAsync()
     {
+        using var startup = app.CreateClient();
         await using var connection = await app.Database();
         await using var command = new NpgsqlCommand(
-            "TRUNCATE sessions, accounts, attempt_events, ip_guard, rooms, bookings", connection);
+            "TRUNCATE sessions, accounts, attempt_events, ip_guard, listings", connection);
         await command.ExecuteNonQueryAsync();
     }
 
@@ -81,8 +82,8 @@ public sealed class AuthTests : IAsyncLifetime
             FROM generate_series(1, @count)
             """, connection);
         command.Parameters.AddWithValue("kind", kind);
-        command.Parameters.AddWithValue("email", (object?)email ?? DBNull.Value);
-        command.Parameters.AddWithValue("ok", (object?)ok ?? DBNull.Value);
+        command.Parameters.AddWithValue("email", NpgsqlTypes.NpgsqlDbType.Varchar, (object?)email ?? DBNull.Value);
+        command.Parameters.AddWithValue("ok", NpgsqlTypes.NpgsqlDbType.Boolean, (object?)ok ?? DBNull.Value);
         command.Parameters.AddWithValue("back", backdate);
         command.Parameters.AddWithValue("count", count);
         await command.ExecuteNonQueryAsync();
@@ -134,8 +135,8 @@ public sealed class AuthTests : IAsyncLifetime
 
         Assert.Equal("User", await Scalar<string>("SELECT role FROM accounts"));
         Assert.Equal(1L, await Scalar<long>("SELECT count(*) FROM accounts"));
-        var hash = await Scalar<string>("SELECT password_hash FROM accounts")!;
-        Assert.StartsWith("$V3$", hash);
+        var hash = (await Scalar<string>("SELECT password_hash FROM accounts"))!;
+        Assert.Equal((byte)1, Convert.FromBase64String(hash)[0]);
         Assert.True(hash.Length > 20);
         Assert.False(hash.Contains(Password, StringComparison.Ordinal));
         Assert.Equal(Email, await Scalar<string>("SELECT email_norm FROM accounts"));
@@ -505,7 +506,7 @@ public sealed class AuthTests : IAsyncLifetime
         var reservationId = reservation.GetProperty("reservation").GetProperty("id").GetString()!;
 
         var strangerCard = await Body(await stranger.GetAsync($"/api/listings/{listingId}"));
-        Assert.False(strangerCard.TryGetProperty("reservation", out _)
+        Assert.True(!strangerCard.TryGetProperty("reservation", out _)
             || strangerCard.GetProperty("reservation").ValueKind == JsonValueKind.Null);
         Assert.False(strangerCard.GetRawText().Contains("Knock twice", StringComparison.Ordinal));
         Assert.Equal(HttpStatusCode.Forbidden,
