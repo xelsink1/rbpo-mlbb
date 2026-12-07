@@ -1,0 +1,72 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  89.09kB
+Step 1/13 : FROM mcr.microsoft.com/dotnet/sdk:10.0.401@sha256:e70cdb7f80b0348f5cb85f19a8f670fca061f033d57eed12fa003d58b0e06317 AS build
+10.0.401: Pulling from dotnet/sdk
+Digest: sha256:e70cdb7f80b0348f5cb85f19a8f670fca061f033d57eed12fa003d58b0e06317
+Status: Image is up to date for mcr.microsoft.com/dotnet/sdk:10.0.401@sha256:e70cdb7f80b0348f5cb85f19a8f670fca061f033d57eed12fa003d58b0e06317
+ ---> e70cdb7f80b0
+Step 2/13 : WORKDIR /source
+ ---> Using cache
+ ---> 9e6f737db91a
+Step 3/13 : COPY src/WiseDubs.Api/WiseDubs.Api.csproj src/WiseDubs.Api/packages.lock.json src/WiseDubs.Api/
+ ---> Using cache
+ ---> 46289f0a4736
+Step 4/13 : RUN dotnet restore src/WiseDubs.Api/WiseDubs.Api.csproj --locked-mode
+ ---> Using cache
+ ---> 3de61db964dd
+Step 5/13 : COPY src/WiseDubs.Api/ src/WiseDubs.Api/
+ ---> Using cache
+ ---> 88c0fd086d2f
+Step 6/13 : RUN dotnet publish src/WiseDubs.Api/WiseDubs.Api.csproj --no-restore --configuration Release --output /publish
+ ---> Using cache
+ ---> 145af924e655
+Step 7/13 : FROM mcr.microsoft.com/dotnet/aspnet:10.0.15-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5 AS runtime
+10.0.15-noble: Pulling from dotnet/aspnet
+1af4d5df037d: Pulling fs layer
+8deaca334666: Pulling fs layer
+d0fa9013d7ec: Pulling fs layer
+79e5bce723ae: Pulling fs layer
+0782cda75bb3: Pulling fs layer
+8c6ef2d2b1de: Pulling fs layer
+d0fa9013d7ec: Download complete
+0782cda75bb3: Download complete
+1af4d5df037d: Download complete
+79e5bce723ae: Download complete
+8c6ef2d2b1de: Download complete
+8deaca334666: Download complete
+8deaca334666: Pull complete
+d0fa9013d7ec: Pull complete
+1af4d5df037d: Pull complete
+0782cda75bb3: Pull complete
+8c6ef2d2b1de: Pull complete
+79e5bce723ae: Pull complete
+Digest: sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5
+Status: Downloaded newer image for mcr.microsoft.com/dotnet/aspnet:10.0.15-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5
+ ---> 446dbac5f411
+Step 8/13 : WORKDIR /app
+ ---> Running in 3d7cbeab17e4
+ ---> Removed intermediate container 3d7cbeab17e4
+ ---> 946efd7e4f04
+Step 9/13 : COPY --from=build /publish .
+ ---> 42e4965bb2ca
+Step 10/13 : ENV ASPNETCORE_HTTP_PORTS=8080 ASPNETCORE_ENVIRONMENT=Production
+ ---> Running in a061611614b0
+ ---> Removed intermediate container a061611614b0
+ ---> cc34af03d5fe
+Step 11/13 : USER $APP_UID
+ ---> Running in df8346a697dd
+ ---> Removed intermediate container df8346a697dd
+ ---> 0117c7d128b6
+Step 12/13 : EXPOSE 8080
+ ---> Running in 6f3f87582bac
+ ---> Removed intermediate container 6f3f87582bac
+ ---> ea7def2e25db
+Step 13/13 : ENTRYPOINT ["dotnet", "WiseDubs.Api.dll"]
+ ---> Running in e75bbfeddc46
+ ---> Removed intermediate container e75bbfeddc46
+ ---> 3e98f9636170
+Successfully built 3e98f9636170
+Successfully tagged wisedubs-ek3:runtime-refresh

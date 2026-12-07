@@ -1,0 +1,11 @@
+2026-12-07T10:40:27Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-07T10:40:29Z	INFO	Detected OS	family="ubuntu" version="24.04"
+2026-12-07T10:40:29Z	INFO	[ubuntu] Detecting vulnerabilities...	os_version="24.04" pkg_num=97
+2026-12-07T10:40:29Z	INFO	Number of language-specific files	num=3
+2026-12-07T10:40:29Z	INFO	[dotnet-core] Detecting vulnerabilities...
+
+📣 [34mNotices:[0m
+  - Version 0.77.0 of Trivy is now available, current version is 0.76.2
+
+To suppress version checks, run Trivy scans with the --skip-version-check flag
+

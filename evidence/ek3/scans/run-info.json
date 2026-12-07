@@ -1,0 +1,528 @@
+{
+  "recorded_at_utc": "2026-12-07T09:21:16.830270+00:00",
+  "source_commit": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+  "source_state": "Functional files match source_commit; report branch may contain later documentation-only changes",
+  "application_image": {
+    "id": "sha256:73e551d161bf77dd3294216def503e11585e991c686b7df4af3aa978e3c59b17",
+    "tags": [
+      "wisedubs-ek3:7bd1abe"
+    ],
+    "digests": [
+      "wisedubs-ek3@sha256:73e551d161bf77dd3294216def503e11585e991c686b7df4af3aa978e3c59b17"
+    ],
+    "architecture": "arm64",
+    "os": "linux"
+  },
+  "scanner_images": [
+    {
+      "id": "sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
+      "tags": [
+        "aquasec/trivy:0.76.2"
+      ],
+      "digests": [
+        "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+      ],
+      "architecture": "arm64",
+      "os": "linux"
+    },
+    {
+      "id": "sha256:03215d0e98b661d0ecbc8575dbc14d65be1743b5de5df6410aecb7e80f95b060",
+      "tags": [
+        "anchore/syft:v1.57.1"
+      ],
+      "digests": [
+        "anchore/syft@sha256:03215d0e98b661d0ecbc8575dbc14d65be1743b5de5df6410aecb7e80f95b060"
+      ],
+      "architecture": "arm64",
+      "os": "linux"
+    }
+  ],
+  "source_sha256": [
+    {
+      "file": ".dockerignore",
+      "sha256": "d754c437b87d79692fb35281aacfbd0177219cccd834a628a1ff1b55f7fa1bc6"
+    },
+    {
+      "file": ".semgrepignore",
+      "sha256": "2540ecaf58e25dee2bea883d8563ba24f686c857b3a9c0ccbaf4ceda633ac3e7"
+    },
+    {
+      "file": "Dockerfile",
+      "sha256": "be351be09d874be24c3a44383570e3778e75e566d1cbe212d2c85bf62c7490b5"
+    },
+    {
+      "file": "compose.test.yaml",
+      "sha256": "f13a484ae936025a171f2521c68d3f2ac418064dd307826adc8076d6a1cfab1f"
+    },
+    {
+      "file": "compose.yaml",
+      "sha256": "a02fcd699640f932a526b4948be1d5a957c4d83d79a55c85f500235f88c8bd2f"
+    },
+    {
+      "file": "scripts/check-security.sh",
+      "sha256": "6402014d336f028a87c14fdabdefac484be03a742dbf9ec524babe4bb7457bf1"
+    },
+    {
+      "file": "security/README.md",
+      "sha256": "60c25dd504a741bed13e807160b28b40c762b84cb541e626cc527d6dab720311"
+    },
+    {
+      "file": "security/csharp.yml",
+      "sha256": "112d3c3fd64f58b3cff14e4863e900dca6cfa43784f92411d1c93a25f7b62c93"
+    },
+    {
+      "file": "security/gitleaks.toml",
+      "sha256": "37cfd1011641d4d8a559c4722359763ce3dc8d86f92ace0868c2827a7ca31215"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AccountModels.cs",
+      "sha256": "692ddf4d95d8ec3cee6aa5a6f75e4b3025bba00f510272847042cd766723b9e0"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AccountStore.cs",
+      "sha256": "4b68ba171abce00d66a53db52b225ad89811190e32b708ce14857f5c780b4cdb"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AuthEndpoints.cs",
+      "sha256": "282a5ef65d18f9ac97ef20e415410641df1d594af27aef9b4ebbe8c58222b734"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/SessionAuthenticationHandler.cs",
+      "sha256": "9eae2682c9a520b1912467a068b3819e402163a576ce288ffcc6bfd2112a4606"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/Tokens.cs",
+      "sha256": "a3a61e9e0ccb5660a2110d2200c2682950e814082a5f9cdbc52ecdda2480b8f3"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingEndpoints.cs",
+      "sha256": "637cd0138e4bfefd04e86c760d0371fb75b776e19132913826b71da171558166"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingModels.cs",
+      "sha256": "a5873124b4075baaeaa5124b921b5ff3daebd9310b8878c1a6d2e76d9844cd2b"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingStore.cs",
+      "sha256": "33977c151c826ab98fe2f67c842f2a7ff96c6fe5872ebadf6297ab879899e5a5"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingEndpoints.cs",
+      "sha256": "a69ca606d768986549350fc51442afc93a384e8bc3b932bed04574a3f2d22811"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingModels.cs",
+      "sha256": "cecc3e628d0fe7188a476144e3192c662e49fbd76a8b002679330d8d4cf1dea8"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingStore.cs",
+      "sha256": "be391cffc64266e0ce338b4f02243ba4b6633374746ec0a0992efd4658f6d158"
+    },
+    {
+      "file": "src/WiseDubs.Api/Program.cs",
+      "sha256": "243a8419732a9617914d8696e73fba431ed7ef5b65b146e4853ab051d5a0138f"
+    },
+    {
+      "file": "src/WiseDubs.Api/WiseDubs.Api.csproj",
+      "sha256": "78e52ed7c335aff08c1ebe99d7ef2fb9f818541c4e86eafdfb875abca695d763"
+    },
+    {
+      "file": "src/WiseDubs.Api/packages.lock.json",
+      "sha256": "3fad66c6b0501278ed705539cd024cbc03d0ae18a78d2d59c01dcc2389ffa527"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/AuthApp.cs",
+      "sha256": "24596dd883f22582c7da36066367ed1ddd529af3af1c877ba56885edfb50ad5d"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/AuthTests.cs",
+      "sha256": "b382d43b7b7db51c31bf3709259cfcb514a427fce3cb4684a73e3ef9aacfe4ef"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/BookingTests.cs",
+      "sha256": "28442979698eae29a304bb29026332ccdf9ebe8e31fca4e288e4e7445c19afd9"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/DatabaseCollection.cs",
+      "sha256": "082feb2c96259f53f7780c5dd30829006e09fb0dab6edc181b3a38d2820c781c"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/ListingApp.cs",
+      "sha256": "0320360fead972d8394c76304a3eeedd3c3c50f78a1b29ebd7d6146cb2a27018"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/ListingTests.cs",
+      "sha256": "88266e813eb6731d9012006f22ebff86124deca0cd11f552a4e39a2aa885afa2"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj",
+      "sha256": "b3aae511859bcd861b277815c4aa3016ff8f3fa1bc86c3fcd47fb686e87fd040"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/packages.lock.json",
+      "sha256": "dedcb2230693e45fb0297b3d8d93086913bf90a0b1bc204f1040d6988b7b1a9c"
+    }
+  ],
+  "publishable_snapshot_manifest": "publishable-manifest.json",
+  "publishable_snapshot_scope": "git ls-files --cached --others --exclude-standard; existing regular files only; .env not read",
+  "static_analysis": {
+    "semgrep_findings": 0,
+    "semgrep_errors": 0,
+    "scanned_csharp_files": [
+      "src/WiseDubs.Api/Accounts/AccountModels.cs",
+      "src/WiseDubs.Api/Accounts/AccountStore.cs",
+      "src/WiseDubs.Api/Accounts/AuthEndpoints.cs",
+      "src/WiseDubs.Api/Accounts/SessionAuthenticationHandler.cs",
+      "src/WiseDubs.Api/Accounts/Tokens.cs",
+      "src/WiseDubs.Api/Bookings/BookingEndpoints.cs",
+      "src/WiseDubs.Api/Bookings/BookingModels.cs",
+      "src/WiseDubs.Api/Bookings/BookingStore.cs",
+      "src/WiseDubs.Api/Listings/ListingEndpoints.cs",
+      "src/WiseDubs.Api/Listings/ListingModels.cs",
+      "src/WiseDubs.Api/Listings/ListingStore.cs",
+      "src/WiseDubs.Api/Program.cs",
+      "tests/WiseDubs.Api.Tests/AuthApp.cs",
+      "tests/WiseDubs.Api.Tests/AuthTests.cs",
+      "tests/WiseDubs.Api.Tests/BookingTests.cs",
+      "tests/WiseDubs.Api.Tests/DatabaseCollection.cs",
+      "tests/WiseDubs.Api.Tests/ListingApp.cs",
+      "tests/WiseDubs.Api.Tests/ListingTests.cs"
+    ],
+    "gitleaks_files_findings": 0,
+    "gitleaks_history_findings": 0,
+    "run_info": {
+      "base_commit": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+      "source_directory": "/Users/xelsinki/rbpo-mlbb-ek3/artifacts/ek3/publishable",
+      "source_state": "working-tree-snapshot",
+      "history_scope": "all reachable refs in the available local repository",
+      "semgrep_image": "semgrep/semgrep:1.175.0",
+      "gitleaks_image": "zricethezav/gitleaks:v8.30.1",
+      "started_at": "2026-12-07T09:12:52Z",
+      "semgrep_exit_code": "0",
+      "gitleaks_files_exit_code": "0",
+      "gitleaks_history_exit_code": "0",
+      "finished_at": "2026-12-07T09:12:55Z"
+    }
+  },
+  "nuget_sca": {
+    "created_at": "2026-12-07T09:14:58.890291648Z",
+    "package_finding_records": 0,
+    "unique_advisory_ids": 0,
+    "by_severity": {},
+    "targets": [
+      {
+        "target": "packages.lock.json",
+        "class": "lang-pkgs",
+        "type": "nuget",
+        "package_finding_records": 0,
+        "by_severity": {}
+      }
+    ],
+    "status": "scan completed; applicability and decisions require project-specific triage"
+  },
+  "test_nuget_sca": {
+    "created_at": "2026-12-07T09:15:55.940914741Z",
+    "package_finding_records": 0,
+    "unique_advisory_ids": 0,
+    "by_severity": {},
+    "targets": [
+      {
+        "target": "packages.lock.json",
+        "class": "lang-pkgs",
+        "type": "nuget",
+        "package_finding_records": 0,
+        "by_severity": {}
+      }
+    ],
+    "status": "scan completed; applicability and decisions require project-specific triage"
+  },
+  "runtime_image_scan": {
+    "created_at": "2026-12-07T09:16:18.185137656Z",
+    "package_finding_records": 115,
+    "unique_advisory_ids": 75,
+    "by_severity": {
+      "HIGH": 16,
+      "MEDIUM": 91,
+      "LOW": 6,
+      "CRITICAL": 2
+    },
+    "targets": [
+      {
+        "target": "wisedubs-ek3:7bd1abe (ubuntu 24.04)",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "package_finding_records": 95,
+        "by_severity": {
+          "HIGH": 2,
+          "MEDIUM": 87,
+          "LOW": 6
+        }
+      },
+      {
+        "target": "app/WiseDubs.Api.deps.json",
+        "class": "lang-pkgs",
+        "type": "dotnet-core",
+        "package_finding_records": 0,
+        "by_severity": {}
+      },
+      {
+        "target": "usr/share/dotnet/shared/Microsoft.AspNetCore.App/10.0.12/Microsoft.AspNetCore.App.deps.json",
+        "class": "lang-pkgs",
+        "type": "dotnet-core",
+        "package_finding_records": 12,
+        "by_severity": {
+          "CRITICAL": 2,
+          "HIGH": 8,
+          "MEDIUM": 2
+        }
+      },
+      {
+        "target": "usr/share/dotnet/shared/Microsoft.NETCore.App/10.0.12/Microsoft.NETCore.App.deps.json",
+        "class": "lang-pkgs",
+        "type": "dotnet-core",
+        "package_finding_records": 8,
+        "by_severity": {
+          "HIGH": 6,
+          "MEDIUM": 2
+        }
+      }
+    ],
+    "status": "scan completed; applicability and decisions require project-specific triage"
+  },
+  "sbom_sca": {
+    "created_at": "2026-12-07T09:18:25.823949175Z",
+    "package_finding_records": 33,
+    "unique_advisory_ids": 33,
+    "by_severity": {
+      "HIGH": 15,
+      "MEDIUM": 16,
+      "CRITICAL": 2
+    },
+    "targets": [
+      {
+        "target": "/reports/runtime.cdx.json (ubuntu 24.04)",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "package_finding_records": 13,
+        "by_severity": {
+          "HIGH": 1,
+          "MEDIUM": 12
+        }
+      },
+      {
+        "target": "",
+        "class": "lang-pkgs",
+        "type": "nuget",
+        "package_finding_records": 20,
+        "by_severity": {
+          "CRITICAL": 2,
+          "HIGH": 14,
+          "MEDIUM": 4
+        }
+      }
+    ],
+    "status": "scan completed; applicability and decisions require project-specific triage"
+  },
+  "sbom": {
+    "format": "CycloneDX",
+    "spec_version": "1.7",
+    "scope": "squashed filesystem of the exact local runtime container image",
+    "components": 3750,
+    "component_types": {
+      "library": 101,
+      "operating-system": 1,
+      "file": 3648
+    },
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.57.1"
+        }
+      ]
+    }
+  },
+  "trivy_database": {
+    "Version": 2,
+    "NextUpdate": "2026-12-08T07:04:39.731363155Z",
+    "UpdatedAt": "2026-12-07T07:04:39.731363656Z",
+    "DownloadedAt": "2026-12-07T09:14:58.819536896Z"
+  },
+  "ci_summary": "ci/summary.json",
+  "local_exit_codes": {
+    "nuget-sca": 0,
+    "test-nuget-sca": 0,
+    "runtime-image-scan": 0,
+    "sbom-sca": 0,
+    "syft": 0
+  },
+  "commands": {
+    "static": "HISTORY_REPOSITORY=<repository> SECURITY_REPORT_DIR=<scans>/static sh <publishable>/scripts/check-security.sh",
+    "nuget_sca": "aquasec/trivy:0.76.2 fs --scanners vuln --format json --output <report> <publishable>/src/WiseDubs.Api",
+    "test_nuget_sca": "aquasec/trivy:0.76.2 fs --scanners vuln --format json --output <report> <publishable>/tests/WiseDubs.Api.Tests",
+    "image_scan": "aquasec/trivy:0.76.2 image --image-src docker --scanners vuln --pkg-types os,library --format json --output <report> wisedubs-ek3:7bd1abe",
+    "sbom": "anchore/syft:v1.57.1 scan docker:wisedubs-ek3:7bd1abe --scope squashed -o cyclonedx-json=<report>",
+    "sbom_sca": "aquasec/trivy:0.76.2 sbom --format json --output <report> runtime.cdx.json"
+  },
+  "limitations": [
+    "NuGet manifest scans do not replace shared runtime and OS component scanning.",
+    "The local runtime image is linux/arm64; remote CI may build another architecture.",
+    "SBOM-SCA has 33 records versus direct image scan 115; use the direct image result for full observed OS scope, and do not treat the smaller count as a retest.",
+    "Two critical and sixteen high component records remain subject to applicability assessment; scanner exit 0 does not establish release readiness.",
+    "Static current-file secret scanning applies to the exported publishable snapshot, not the ignored live .env or later report additions.",
+    ".env was neither opened nor copied and no global .env exclusions were added.",
+    "Remote CI job/step/artifact metadata is verified; raw remote ZIPs were not downloaded without authentication."
+  ],
+  "raw_sha256": [
+    {
+      "file": "advisories/GHSA-fpq8-4vhr-rcxx.json",
+      "sha256": "15530418a6502fbd41473f6e92dd674ba1a2f0dc09f392946e7fb63e15a57b51"
+    },
+    {
+      "file": "advisories/GHSA-rv87-ccxw-8ggf.json",
+      "sha256": "2edd42f2baf28ce07c4b43857de9bd8896856eac2cf8f440e3f9f13af8bca91f"
+    },
+    {
+      "file": "ci/artifacts.json",
+      "sha256": "4876a356a98b4514c812fff7b76fe07ec4cfebe32722a18716af00c214f31501"
+    },
+    {
+      "file": "ci/jobs.json",
+      "sha256": "afd84da402da4ff4a6e8bfd353ab19a05e4ef5b7798916b9aab3e5d7a75283f0"
+    },
+    {
+      "file": "ci/runs.json",
+      "sha256": "d0da54b3bdc8733670b149c837dc1cd85d31fdd5dc34281fda60bd36685ed9b5"
+    },
+    {
+      "file": "ci/summary.json",
+      "sha256": "212a0af3312e1960711ad496887b57b8e4acc7806ccc2def66da1c193fa7c835"
+    },
+    {
+      "file": "image-inspect.jsonl",
+      "sha256": "0b7a624d9efad78c7101e7bf153deba239a95ee32df067800e9a581ab971a115"
+    },
+    {
+      "file": "image-vs-sbom-comparison.json",
+      "sha256": "84b4674173c8256dec28984e0ebba8e7d97f2a1fed6deb7f7e2d5c6ae62ffef5"
+    },
+    {
+      "file": "nuget-dependencies.json",
+      "sha256": "f572e5feb3a44726d9e094e3dc2993c15705ff953e416ee2cbe83d197a878bae"
+    },
+    {
+      "file": "nuget-sca.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "nuget-sca.json",
+      "sha256": "8b1acd2e3c5223555d9801dc636d3367df9efa82933481df560858411b8373cf"
+    },
+    {
+      "file": "nuget-sca.log",
+      "sha256": "b09666b7ef411a8bd19819ab8e2501cf4fd31a6e150146f91dba39af3d55cec9"
+    },
+    {
+      "file": "publishable-manifest.json",
+      "sha256": "24e35d61d83399c154c9e9f25e19ecef4096750fefe9fcabe8f0a54a3e403822"
+    },
+    {
+      "file": "runtime-findings-summary.json",
+      "sha256": "c04ca085a460bc86ea6fe1941b2e9d3be4da57164ce4e8054cb7b2076c512173"
+    },
+    {
+      "file": "runtime-image-scan.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "runtime-image-scan.json",
+      "sha256": "a06bf3172ba7e8f7d8ca8bc9964d0fb44c2300004ae3abf13d8cb5557f9a7a47"
+    },
+    {
+      "file": "runtime-image-scan.log",
+      "sha256": "b5055870594846c71bbed2f451c60911845baf1438cbb4d637c877f9b2f0e423"
+    },
+    {
+      "file": "runtime.cdx.json",
+      "sha256": "4a6a6e572a95b9bb0867ec1ef8896088ba29746b44b1d69e7dd2708e20494b16"
+    },
+    {
+      "file": "sbom-sca.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "sbom-sca.json",
+      "sha256": "d0c280d6ce0649b1f0efa615670fc081bada964f39068575be3bd8c238fda2a6"
+    },
+    {
+      "file": "sbom-sca.log",
+      "sha256": "be34492ddb3b8b99df85ac9c9d3a46f66e7f520a6b68f8a9999e3955291e1937"
+    },
+    {
+      "file": "static/gitleaks-files.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "static/gitleaks-files.log",
+      "sha256": "9b2fa96464674e1ae02a6e6534f5067610057f62849df55d4a5384f2f74d1193"
+    },
+    {
+      "file": "static/gitleaks-history.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "static/gitleaks-history.log",
+      "sha256": "107f2c5c67f269d23a55e3014d7bde812b1e4caae9c383423607f5c889fd82cb"
+    },
+    {
+      "file": "static/run-info.txt",
+      "sha256": "8c3b66f385ff3eb7374f34ac1f1030f6dbb3457674d1afaf72d727d764b655cd"
+    },
+    {
+      "file": "static/semgrep.json",
+      "sha256": "7623af79f270c29ab7a0add6797ec6e0824237a3d8829d91cb7b9c80abf52018"
+    },
+    {
+      "file": "static/semgrep.log",
+      "sha256": "2908c15005e1d184f0d52f95d6f73546b7bde1e94be424986750cfa400c1ad31"
+    },
+    {
+      "file": "static/source-sha256.txt",
+      "sha256": "6baf5d01042084ed7e4673d4487fc933ac6c75527a79b5c0382ed2297fc29133"
+    },
+    {
+      "file": "syft.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "syft.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "test-nuget-sca.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "test-nuget-sca.json",
+      "sha256": "bdcd2e87bde13cb4c643bc1ea07d91fe23c243b078147632e4e248fb116f93b9"
+    },
+    {
+      "file": "test-nuget-sca.log",
+      "sha256": "67d801acb1f455f600dedc96b9f4dc3f6076c78b05a8ab7dbdb960d87e5486c7"
+    },
+    {
+      "file": "tool-versions/syft.json",
+      "sha256": "7bf9821a60aec6ff0b712273007941320493e2c91a2e7b85ecfa987b228c53bb"
+    },
+    {
+      "file": "tool-versions/trivy.txt",
+      "sha256": "dc7823a094d3b9c8cfbebf557d74305687ee39a17d100186e65556709fdfe53d"
+    },
+    {
+      "file": "trivy-db-metadata.json",
+      "sha256": "a94db43b0737311128d6680df090067324dbf2f5190151cfe54202d3aa28c0d3"
+    }
+  ]
+}

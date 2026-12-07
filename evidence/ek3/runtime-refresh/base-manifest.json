@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+  "manifests": [
+    {
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "size": 1580,
+      "digest": "sha256:081617753619f9111e62790524909f9126e2a0fe3846dd0a25a4abd53be8b35f",
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      }
+    },
+    {
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "size": 1580,
+      "digest": "sha256:59b7bb0011a17fb87fce525c8feebc06b8979a0af61ae59d2d11c93ea51d7abb",
+      "platform": {
+        "architecture": "arm",
+        "os": "linux",
+        "variant": "v7"
+      }
+    },
+    {
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "size": 1580,
+      "digest": "sha256:d0497b535a3f200b4f7673236004c18efc2fd5288ce018cc88faa9721e5ef30d",
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux"
+      }
+    }
+  ],
+  "resolved_tag": "10.0.15-noble",
+  "registry_digest": "sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5"
+}

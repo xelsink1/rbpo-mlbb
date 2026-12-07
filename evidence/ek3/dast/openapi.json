@@ -1,0 +1,167 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "WiseDubs bounded DAST read surface",
+    "version": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8"
+  },
+  "servers": [
+    {
+      "url": "http://app:8080"
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "operationId": "read0",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    },
+    "/api/listings": {
+      "get": {
+        "operationId": "read1",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      },
+      "post": {
+        "operationId": "createDastListing",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "description",
+                  "authorContact",
+                  "meetingPlace"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "default": "DAST scan object",
+                    "example": "DAST scan object"
+                  },
+                  "description": {
+                    "type": "string",
+                    "default": "Disposable scanner text",
+                    "example": "Disposable scanner text"
+                  },
+                  "authorContact": {
+                    "type": "string",
+                    "default": "fictional-contact",
+                    "example": "fictional-contact"
+                  },
+                  "meetingPlace": {
+                    "type": "string",
+                    "default": "Test lobby",
+                    "example": "Test lobby"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created disposable listing"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    },
+    "/api/listings/447124db-210d-4ca0-a287-1ccc4b55244d": {
+      "get": {
+        "operationId": "read2",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    },
+    "/api/reservations/06f806fb-aa55-49c2-8111-f5bc692305ae": {
+      "get": {
+        "operationId": "read3",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    },
+    "/api/rooms": {
+      "get": {
+        "operationId": "read4",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    },
+    "/api/rooms/e37e0508-d22b-40ff-bb15-1405705da89e/availability": {
+      "get": {
+        "operationId": "read5",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    },
+    "/api/bookings/58557526-7a9b-4026-b868-7b4843c02f35": {
+      "get": {
+        "operationId": "read6",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    },
+    "/api/me/bookings": {
+      "get": {
+        "operationId": "read7",
+        "responses": {
+          "200": {
+            "description": "Authorized read"
+          },
+          "401": {
+            "description": "Guest rejected"
+          }
+        }
+      }
+    }
+  }
+}

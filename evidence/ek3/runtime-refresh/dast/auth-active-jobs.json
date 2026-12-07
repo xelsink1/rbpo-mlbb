@@ -1,0 +1,19 @@
+{
+  "scan": {
+    "scans": [
+      {
+        "reqCount": "50",
+        "alertCount": "0",
+        "progress": "100",
+        "newAlertCount": "0",
+        "id": "0",
+        "state": "FINISHED"
+      }
+    ]
+  },
+  "plugin_message_counts": [
+    8,
+    28
+  ],
+  "messages_sent": 36
+}

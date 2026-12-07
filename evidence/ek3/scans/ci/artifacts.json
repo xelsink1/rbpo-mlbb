@@ -1,0 +1,85 @@
+{
+  "total_count": 4,
+  "artifacts": [
+    {
+      "id": 16044585665,
+      "node_id": "MDg6QXJ0aWZhY3QxNjA0NDU4NTY2NQ==",
+      "name": "sca-sbom-7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+      "size_in_bytes": 111047,
+      "url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16044585665",
+      "archive_download_url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16044585665/zip",
+      "expired": false,
+      "digest": "sha256:ae3b86a2b9ae12c28da6920df9c46feffa2e9a18a067ebe1de2221c45245d4d3",
+      "created_at": "2026-12-07T08:53:07Z",
+      "updated_at": "2026-12-07T08:53:07Z",
+      "expires_at": "2027-03-07T08:51:12Z",
+      "workflow_run": {
+        "id": 47784208206,
+        "repository_id": 1373248188,
+        "head_repository_id": 1373248188,
+        "head_branch": "main",
+        "head_sha": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8"
+      }
+    },
+    {
+      "id": 16044266718,
+      "node_id": "MDg6QXJ0aWZhY3QxNjA0NDI2NjcxOA==",
+      "name": "sbom-image-7bd1abef3ff4c6013957a3531ef83f7ac8095ca8.spdx.json",
+      "size_in_bytes": 420906,
+      "url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16044266718",
+      "archive_download_url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16044266718/zip",
+      "expired": false,
+      "digest": "sha256:9402d6bbdc045cf946a28ed1b905d8797daf41fe8fddc2def01b63bc6ea6051c",
+      "created_at": "2026-12-07T08:53:06Z",
+      "updated_at": "2026-12-07T08:53:06Z",
+      "expires_at": "2027-03-07T08:51:12Z",
+      "workflow_run": {
+        "id": 47784208206,
+        "repository_id": 1373248188,
+        "head_repository_id": 1373248188,
+        "head_branch": "main",
+        "head_sha": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8"
+      }
+    },
+    {
+      "id": 16044240354,
+      "node_id": "MDg6QXJ0aWZhY3QxNjA0NDI0MDM1NA==",
+      "name": "test-results-7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+      "size_in_bytes": 16439,
+      "url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16044240354",
+      "archive_download_url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16044240354/zip",
+      "expired": false,
+      "digest": "sha256:6cf0f3e2b51414d96c9f2bb91cf7a86fdbf613e282a5e22869db948d335bcd17",
+      "created_at": "2026-12-07T08:52:09Z",
+      "updated_at": "2026-12-07T08:52:09Z",
+      "expires_at": "2027-03-07T08:51:12Z",
+      "workflow_run": {
+        "id": 47784208206,
+        "repository_id": 1373248188,
+        "head_repository_id": 1373248188,
+        "head_branch": "main",
+        "head_sha": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8"
+      }
+    },
+    {
+      "id": 16043913206,
+      "node_id": "MDg6QXJ0aWZhY3QxNjA0MzkxMzIwNg==",
+      "name": "security-reports-7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+      "size_in_bytes": 4525,
+      "url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16043913206",
+      "archive_download_url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/artifacts/16043913206/zip",
+      "expired": false,
+      "digest": "sha256:18d71767c256b4140567cbcbdb284e7aeb0e998861284f191713f483bad5425f",
+      "created_at": "2026-12-07T08:52:25Z",
+      "updated_at": "2026-12-07T08:52:25Z",
+      "expires_at": "2027-03-07T08:51:12Z",
+      "workflow_run": {
+        "id": 47784208206,
+        "repository_id": 1373248188,
+        "head_repository_id": 1373248188,
+        "head_branch": "main",
+        "head_sha": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8"
+      }
+    }
+  ]
+}

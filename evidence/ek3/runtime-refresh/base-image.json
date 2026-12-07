@@ -1,0 +1,8 @@
+{
+  "checked_at_utc": "2026-12-07T10:38:38.283318+00:00",
+  "previous": "mcr.microsoft.com/dotnet/aspnet:10.0.12@sha256:222759b391a1aaf241166672c8f99b2d4ada452e7b5319f3c6e8f265a37b5ad4",
+  "selected": "mcr.microsoft.com/dotnet/aspnet:10.0.15-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5",
+  "registry": "https://mcr.microsoft.com/v2/dotnet/aspnet/manifests/10.0.15-noble",
+  "source_base_commit": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+  "source_state": "uncommitted Dockerfile runtime update; application source and tests unchanged"
+}

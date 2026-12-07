@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="6e4ff3b6-6e05-4d12-b363-9681cb4ac935" name="@8878b93b3254 2026-12-07 08:47:22" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-07T08:47:22.8070143+00:00" queuing="2026-12-07T08:47:22.8070144+00:00" start="2026-12-07T08:47:21.9893988+00:00" finish="2026-12-07T08:47:22.8098437+00:00" />
+  <TestSettings name="default" id="bc5c34dd-caac-4fd5-928c-d15401066d6e">
+    <Deployment runDeploymentRoot="_8878b93b3254_2026-12-07_08_47_22" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="fbdf1e29-8040-43a9-b298-13ee3d8a02f9" testId="1abed72b-095a-5c84-25b6-b3dd106d1d94" testName="WiseDubs.Api.Tests.BookingTests.DateWithoutTimezoneIsRejected" computerName="8878b93b3254" duration="00:00:00.2736478" startTime="2026-12-07T08:47:22.3101884+00:00" endTime="2026-12-07T08:47:22.7504157+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fbdf1e29-8040-43a9-b298-13ee3d8a02f9">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   Created</Message>
+          <StackTrace>   at WiseDubs.Api.Tests.BookingTests.DateWithoutTimezoneIsRejected() in /workspace/tests/WiseDubs.Api.Tests/BookingTests.cs:line 122
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="WiseDubs.Api.Tests.BookingTests.DateWithoutTimezoneIsRejected" storage="/workspace/tests/wisedubs.api.tests/bin/release/net10.0/wisedubs.api.tests.dll" id="1abed72b-095a-5c84-25b6-b3dd106d1d94">
+      <Execution id="fbdf1e29-8040-43a9-b298-13ee3d8a02f9" />
+      <TestMethod codeBase="/workspace/tests/WiseDubs.Api.Tests/bin/Release/net10.0/WiseDubs.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="WiseDubs.Api.Tests.BookingTests" name="DateWithoutTimezoneIsRejected" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="1abed72b-095a-5c84-25b6-b3dd106d1d94" executionId="fbdf1e29-8040-43a9-b298-13ee3d8a02f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="1" executed="1" passed="0" failed="1" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.12)
+[xUnit.net 00:00:00.04]   Discovering: WiseDubs.Api.Tests
+[xUnit.net 00:00:00.07]   Discovered:  WiseDubs.Api.Tests
+[xUnit.net 00:00:00.08]   Starting:    WiseDubs.Api.Tests
+2026-12-07T08:47:22Z info: WiseDubs.Api[0] operation=start result=ready_to_listen
+[xUnit.net 00:00:00.53]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:00.53]       Expected: BadRequest
+[xUnit.net 00:00:00.53]       Actual:   Created
+[xUnit.net 00:00:00.53]       Stack Trace:
+[xUnit.net 00:00:00.53]         /workspace/tests/WiseDubs.Api.Tests/BookingTests.cs(122,0): at WiseDubs.Api.Tests.BookingTests.DateWithoutTimezoneIsRejected()
+[xUnit.net 00:00:00.53]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:00.54]   Finished:    WiseDubs.Api.Tests
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="8878b93b3254" outcome="Error" timestamp="2026-12-07T08:47:22.7521655+00:00">
+        <Text>[xUnit.net 00:00:00.53]     WiseDubs.Api.Tests.BookingTests.DateWithoutTimezoneIsRejected [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

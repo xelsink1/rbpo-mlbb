@@ -1,0 +1,623 @@
+{
+  "recorded_at_utc": "2026-12-07T10:43:29.338109+00:00",
+  "source_base_commit": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+  "source_state": "Uncommitted working tree; only runtime FROM line in Dockerfile differs in product inputs. Documentation and verification helpers also changed separately.",
+  "branch": "docs/ek3-report",
+  "product_patch": {
+    "file": "product.patch",
+    "sha256": "4b56f97a768db37d54727c8c068a884ec492a1713d8496f75164102133afd54e"
+  },
+  "source_sha256": [
+    {
+      "file": ".dockerignore",
+      "sha256": "d754c437b87d79692fb35281aacfbd0177219cccd834a628a1ff1b55f7fa1bc6"
+    },
+    {
+      "file": "Dockerfile",
+      "sha256": "43732dad716e256c7ad8559e3501feb351443e362853a56401b5e15908a9262c"
+    },
+    {
+      "file": "WiseDubs.sln",
+      "sha256": "33106ef2977a860cc447796f678ad1958abe684b9f11ac50f2d3b35ec8074cec"
+    },
+    {
+      "file": "compose.test.yaml",
+      "sha256": "f13a484ae936025a171f2521c68d3f2ac418064dd307826adc8076d6a1cfab1f"
+    },
+    {
+      "file": "compose.yaml",
+      "sha256": "a02fcd699640f932a526b4948be1d5a957c4d83d79a55c85f500235f88c8bd2f"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AccountModels.cs",
+      "sha256": "692ddf4d95d8ec3cee6aa5a6f75e4b3025bba00f510272847042cd766723b9e0"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AccountStore.cs",
+      "sha256": "4b68ba171abce00d66a53db52b225ad89811190e32b708ce14857f5c780b4cdb"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AuthEndpoints.cs",
+      "sha256": "282a5ef65d18f9ac97ef20e415410641df1d594af27aef9b4ebbe8c58222b734"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/SessionAuthenticationHandler.cs",
+      "sha256": "9eae2682c9a520b1912467a068b3819e402163a576ce288ffcc6bfd2112a4606"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/Tokens.cs",
+      "sha256": "a3a61e9e0ccb5660a2110d2200c2682950e814082a5f9cdbc52ecdda2480b8f3"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingEndpoints.cs",
+      "sha256": "637cd0138e4bfefd04e86c760d0371fb75b776e19132913826b71da171558166"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingModels.cs",
+      "sha256": "a5873124b4075baaeaa5124b921b5ff3daebd9310b8878c1a6d2e76d9844cd2b"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingStore.cs",
+      "sha256": "33977c151c826ab98fe2f67c842f2a7ff96c6fe5872ebadf6297ab879899e5a5"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingEndpoints.cs",
+      "sha256": "a69ca606d768986549350fc51442afc93a384e8bc3b932bed04574a3f2d22811"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingModels.cs",
+      "sha256": "cecc3e628d0fe7188a476144e3192c662e49fbd76a8b002679330d8d4cf1dea8"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingStore.cs",
+      "sha256": "be391cffc64266e0ce338b4f02243ba4b6633374746ec0a0992efd4658f6d158"
+    },
+    {
+      "file": "src/WiseDubs.Api/Program.cs",
+      "sha256": "243a8419732a9617914d8696e73fba431ed7ef5b65b146e4853ab051d5a0138f"
+    },
+    {
+      "file": "src/WiseDubs.Api/WiseDubs.Api.csproj",
+      "sha256": "78e52ed7c335aff08c1ebe99d7ef2fb9f818541c4e86eafdfb875abca695d763"
+    },
+    {
+      "file": "src/WiseDubs.Api/packages.lock.json",
+      "sha256": "3fad66c6b0501278ed705539cd024cbc03d0ae18a78d2d59c01dcc2389ffa527"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/AuthApp.cs",
+      "sha256": "24596dd883f22582c7da36066367ed1ddd529af3af1c877ba56885edfb50ad5d"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/AuthTests.cs",
+      "sha256": "b382d43b7b7db51c31bf3709259cfcb514a427fce3cb4684a73e3ef9aacfe4ef"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/BookingTests.cs",
+      "sha256": "28442979698eae29a304bb29026332ccdf9ebe8e31fca4e288e4e7445c19afd9"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/DatabaseCollection.cs",
+      "sha256": "082feb2c96259f53f7780c5dd30829006e09fb0dab6edc181b3a38d2820c781c"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/ListingApp.cs",
+      "sha256": "0320360fead972d8394c76304a3eeedd3c3c50f78a1b29ebd7d6146cb2a27018"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/ListingTests.cs",
+      "sha256": "88266e813eb6731d9012006f22ebff86124deca0cd11f552a4e39a2aa885afa2"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj",
+      "sha256": "b3aae511859bcd861b277815c4aa3016ff8f3fa1bc86c3fcd47fb686e87fd040"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/packages.lock.json",
+      "sha256": "dedcb2230693e45fb0297b3d8d93086913bf90a0b1bc204f1040d6988b7b1a9c"
+    }
+  ],
+  "application_image": {
+    "id": "sha256:3e98f9636170d2e24bc44ba15aaed55ea66d181d828f0618873811dabbe5c0f9",
+    "tags": [
+      "wisedubs-ek3:runtime-refresh"
+    ],
+    "digests": [
+      "wisedubs-ek3@sha256:3e98f9636170d2e24bc44ba15aaed55ea66d181d828f0618873811dabbe5c0f9"
+    ],
+    "architecture": "arm64",
+    "os": "linux"
+  },
+  "base_image": {
+    "checked_at_utc": "2026-12-07T10:38:38.283318+00:00",
+    "previous": "mcr.microsoft.com/dotnet/aspnet:10.0.12@sha256:222759b391a1aaf241166672c8f99b2d4ada452e7b5319f3c6e8f265a37b5ad4",
+    "selected": "mcr.microsoft.com/dotnet/aspnet:10.0.15-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5",
+    "registry": "https://mcr.microsoft.com/v2/dotnet/aspnet/manifests/10.0.15-noble",
+    "source_base_commit": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+    "source_state": "uncommitted Dockerfile runtime update; application source and tests unchanged"
+  },
+  "runtime": {
+    "version": "10.0.15",
+    "report": "runtime-smoke.json",
+    "checks": 33,
+    "http_checks": 32,
+    "ports_checks": 1
+  },
+  "tests": {
+    "report": "tests/tests.trx",
+    "sdk": "10.0.401",
+    "note": "Same pinned SDK test host as baseline; updated production runtime additionally checked by real HTTP smoke and DAST.",
+    "counters": {
+      "total": 79,
+      "executed": 79,
+      "passed": 79,
+      "failed": 0,
+      "error": 0,
+      "timeout": 0,
+      "aborted": 0,
+      "inconclusive": 0,
+      "passedButRunAborted": 0,
+      "notRunnable": 0,
+      "notExecuted": 0,
+      "disconnected": 0,
+      "warning": 0,
+      "completed": 0,
+      "inProgress": 0,
+      "pending": 0
+    },
+    "by_class": {
+      "ListingTests": 43,
+      "AuthTests": 20,
+      "BookingTests": 16
+    }
+  },
+  "components": {
+    "trivy": "0.76.2",
+    "syft": "1.57.1",
+    "database": {
+      "Version": 2,
+      "NextUpdate": "2026-12-08T07:04:39.731363155Z",
+      "UpdatedAt": "2026-12-07T07:04:39.731363656Z",
+      "DownloadedAt": "2026-12-07T10:40:24.594960175Z"
+    },
+    "nuget_runtime": {
+      "records": 0,
+      "unique_advisory_ids": 0,
+      "by_severity": {},
+      "created_at": "2026-12-07T10:40:24.653892472Z"
+    },
+    "nuget_tests": {
+      "records": 0,
+      "unique_advisory_ids": 0,
+      "by_severity": {},
+      "created_at": "2026-12-07T10:40:24.907833314Z"
+    },
+    "image": {
+      "records": 63,
+      "unique_advisory_ids": 34,
+      "by_severity": {
+        "MEDIUM": 58,
+        "LOW": 5
+      },
+      "created_at": "2026-12-07T10:40:29.066776267Z"
+    },
+    "sbom_sca": {
+      "records": 8,
+      "unique_advisory_ids": 8,
+      "by_severity": {
+        "MEDIUM": 8
+      },
+      "created_at": "2026-12-07T10:40:29.316650793Z"
+    },
+    "sbom": {
+      "format": "CycloneDX",
+      "spec_version": "1.7",
+      "component_types": {
+        "library": 101,
+        "operating-system": 1,
+        "file": 3640
+      }
+    },
+    "image_only_records": 55
+  },
+  "dast": {
+    "metadata": "dast/metadata.json",
+    "zap_version": "2.17.1",
+    "zap_image": "ghcr.io/zaproxy/zaproxy:stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+    "runs": [
+      {
+        "mode": "anon",
+        "scanner_completed": true,
+        "active_payload_messages": 48,
+        "passive_queue_remaining": 0,
+        "alert_instances": 1,
+        "final_requestor_status": 401
+      },
+      {
+        "mode": "auth",
+        "scanner_completed": true,
+        "active_payload_messages": 36,
+        "passive_queue_remaining": 0,
+        "alert_instances": 9,
+        "final_requestor_status": 200
+      }
+    ],
+    "scope": [
+      "/health",
+      "/api/listings",
+      "/api/listings/e3e68832-4f74-4afe-b3b6-b32a6e09c640",
+      "/api/reservations/01a2ebfe-4e2d-4de3-b307-069077cf3086",
+      "/api/rooms",
+      "/api/rooms/b48df72d-0942-4550-b3f1-635771d6ffc4/availability",
+      "/api/bookings/7fb6c120-ad0a-44a4-97bd-f770255b8797",
+      "/api/me/bookings"
+    ],
+    "excluded": [
+      "/api/auth/*",
+      "non-GET application operations except POST /api/listings",
+      "UI",
+      "external hosts"
+    ]
+  },
+  "ci": {
+    "status": "not run for this uncommitted candidate",
+    "baseline_url": "https://github.com/xelsink1/rbpo-mlbb/actions/runs/47784208206",
+    "limitation": "Baseline CI success does not verify the updated Dockerfile or pending CycloneDX configuration."
+  },
+  "limitations": [
+    "No full verification of all SR/D criteria or all API methods is claimed.",
+    "Medium/Low OS advisories remain; no exploit reachability test is claimed.",
+    "Local Linux ARM64 candidate only; other architectures and internet deployment not verified."
+  ],
+  "raw_sha256": [
+    {
+      "file": "base-image.json",
+      "sha256": "8994f45209ad005ff8ff4f958df7d77895489323e1af88a66379fed1e43af126"
+    },
+    {
+      "file": "base-manifest.json",
+      "sha256": "247bef5f35004c09aa703bdb42c3832e512d79259d059ab3daf2a840b1736259"
+    },
+    {
+      "file": "before-after.json",
+      "sha256": "9705be3d63e768e3475e543cc02b89804631941f41a55abeb37c9e38e82c2d88"
+    },
+    {
+      "file": "build.log",
+      "sha256": "fdaf9d856426d42b90d4feaa1caf4e0b1f87a2bc3829c8fd1a8b5f347bbab83c"
+    },
+    {
+      "file": "dast/anon-active-jobs.json",
+      "sha256": "e7d6bf3d9e76cd8d1701c38ca6c6a00bcfc5eb01dd5ae82c9a79409c49441776"
+    },
+    {
+      "file": "dast/anon-alerts.json",
+      "sha256": "6c483b025f3c3e8a754cd42cd7993d097a43daa6839251997540ab51d4af98ee"
+    },
+    {
+      "file": "dast/anon-final-requestor.json",
+      "sha256": "1849bd8ce8ee6932b25ca776423a233eaeceed04ed77966a60953839d57703ea"
+    },
+    {
+      "file": "dast/anon-import.json",
+      "sha256": "ac4de3c68957a14954929f91e3ce1f8df47b4c962326d2322f37b5d0ac4460b1"
+    },
+    {
+      "file": "dast/anon-report.html",
+      "sha256": "98a25ebbfb0c1769abc6eb1bc57bd41bccbd12a20408b18ded7404d7f981afe9"
+    },
+    {
+      "file": "dast/anon-report.json",
+      "sha256": "2f2aeeadd921b77de911be0b389c859fd8143f0758e969ff435673921d3b315a"
+    },
+    {
+      "file": "dast/anon-requestor.json",
+      "sha256": "c3a6c9fdcc23daab07a294457eb61cf9834a696264c3be85d44aeafc66d37421"
+    },
+    {
+      "file": "dast/anon-run.json",
+      "sha256": "3b7abbf7b1b273a945f76c22b774aa86ce9b218641bde2b679d208f21cdeed7b"
+    },
+    {
+      "file": "dast/auth-active-jobs.json",
+      "sha256": "f4e75c95185547565b73df9f1188eee7836721d7f6b849f397e84bc5d1a93616"
+    },
+    {
+      "file": "dast/auth-alerts.json",
+      "sha256": "d0a8ae3e24051d34eb15c68213e1b115285be9090fdf56b7c5e6469b7c7773a5"
+    },
+    {
+      "file": "dast/auth-final-requestor.json",
+      "sha256": "5e31de8020ad005676a0c1c1ae698dc96bb726c94c3f7730c1e96108466e0d90"
+    },
+    {
+      "file": "dast/auth-import.json",
+      "sha256": "ac4de3c68957a14954929f91e3ce1f8df47b4c962326d2322f37b5d0ac4460b1"
+    },
+    {
+      "file": "dast/auth-report.html",
+      "sha256": "5c13c4c0e7fe1a5e0d560b50d4cc24d64b2fcfe64ec974d371b70eb2587c6a41"
+    },
+    {
+      "file": "dast/auth-report.json",
+      "sha256": "9ce8437dd8358e2eb91ede23e701d0a2ebac72f92d7e6fc32e1aecc77762c98c"
+    },
+    {
+      "file": "dast/auth-requestor.json",
+      "sha256": "a4824e38ec385fe92019254464d43d61f9ef5ef5d3c9c1fd0017ec0b29012170"
+    },
+    {
+      "file": "dast/auth-run.json",
+      "sha256": "dfac34bb2ebf07cef6916663fef6996d8f811b9cf532d2bdae38bb5c1af39036"
+    },
+    {
+      "file": "dast/compose.yaml",
+      "sha256": "d78a7e3b5b37575949353555034fd17876d1f17a779957c3c87331146ed07aa8"
+    },
+    {
+      "file": "dast/metadata.json",
+      "sha256": "d01517655246ba4e14cc49efed5cd6bd028353616f240413bf2c0866fc783cc3"
+    },
+    {
+      "file": "dast/openapi.json",
+      "sha256": "9a5006d4a2247a11d83e224f36642043f7e0f69cb0eacae5ad0cca4086f91c3b"
+    },
+    {
+      "file": "dast/sha256.json",
+      "sha256": "72d4b2ea1171fa7f84f47e8dd3c914ef8fc2430c6f66c64f1889f094d43e2ff2"
+    },
+    {
+      "file": "dast/zap.log",
+      "sha256": "e004a1a0d10ef6a9f91f6aacce9c2e411be21c607302866973f5057efb1d2055"
+    },
+    {
+      "file": "final-static/gitleaks-files.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "final-static/gitleaks-files.log",
+      "sha256": "49d724204dff6e67bf55b775d68563626adbb522074fca79c1503bcae4d687f7"
+    },
+    {
+      "file": "final-static/gitleaks-history.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "final-static/gitleaks-history.log",
+      "sha256": "0217aa67efb9a5683aa57095a2f50236b792751acf3504f74923b01000299958"
+    },
+    {
+      "file": "final-static/publishable-manifest.json",
+      "sha256": "33c50edf0a037c2e4760be4792302c2ccc14560c723fdb0dd2c560d97c005830"
+    },
+    {
+      "file": "final-static/run-info.txt",
+      "sha256": "b569fd1d9b1489b61c9bdb8f289f9fa8d4583bcb5bb5044f3feb205613ddf4d3"
+    },
+    {
+      "file": "final-static/semgrep.json",
+      "sha256": "7add1e0b14f71df9a4612cb2d7307e56724b577838aba097c4573c3102c1cd93"
+    },
+    {
+      "file": "final-static/semgrep.log",
+      "sha256": "2908c15005e1d184f0d52f95d6f73546b7bde1e94be424986750cfa400c1ad31"
+    },
+    {
+      "file": "final-static/source-sha256.txt",
+      "sha256": "0a5b28ec3684eb903a7f6148490f294e92e75e53d68bdf61fb594ac6de4ee055"
+    },
+    {
+      "file": "product.patch",
+      "sha256": "4b56f97a768db37d54727c8c068a884ec492a1713d8496f75164102133afd54e"
+    },
+    {
+      "file": "runtime-smoke.json",
+      "sha256": "efdb6aa28b0648126d102fb6554068a6bdf381053edeeed9ba7ba91d242800ba"
+    },
+    {
+      "file": "scans/image-vs-sbom-comparison.json",
+      "sha256": "45e262fd04c198ef38da2ea4002b057d1c071ace9e2f195e86cac1819fbe9711"
+    },
+    {
+      "file": "scans/images.jsonl",
+      "sha256": "2cf02468e7c8716b5ad4f531f9120552668bd7765568b32e7e1b012aea1e1b49"
+    },
+    {
+      "file": "scans/manifest-sha256.txt",
+      "sha256": "71ab4ab6fbc152a03892a031820afddaf38a29a8077cf4e379eabb57566e45f4"
+    },
+    {
+      "file": "scans/manifests/runtime/WiseDubs.Api.csproj",
+      "sha256": "78e52ed7c335aff08c1ebe99d7ef2fb9f818541c4e86eafdfb875abca695d763"
+    },
+    {
+      "file": "scans/manifests/runtime/packages.lock.json",
+      "sha256": "3fad66c6b0501278ed705539cd024cbc03d0ae18a78d2d59c01dcc2389ffa527"
+    },
+    {
+      "file": "scans/manifests/tests/WiseDubs.Api.Tests.csproj",
+      "sha256": "b3aae511859bcd861b277815c4aa3016ff8f3fa1bc86c3fcd47fb686e87fd040"
+    },
+    {
+      "file": "scans/manifests/tests/packages.lock.json",
+      "sha256": "dedcb2230693e45fb0297b3d8d93086913bf90a0b1bc204f1040d6988b7b1a9c"
+    },
+    {
+      "file": "scans/nuget-sca.json",
+      "sha256": "c49e264ffc5b460906837bae9690a33517ff591d3cf0bf38b17fce9e268481d1"
+    },
+    {
+      "file": "scans/nuget-sca.log",
+      "sha256": "d5a4064db264518662cddeac7dcb535a1982d802e045192dd7f7e9e7aef7c008"
+    },
+    {
+      "file": "scans/run-info.txt",
+      "sha256": "42ae24446089b5596fe63f0a867fb19d627322190b9cda594c9c68ecbc0048c9"
+    },
+    {
+      "file": "scans/runtime-image-scan.json",
+      "sha256": "b0ecf6b0dba792d57277a4e4a3dec6ea5e6ecc1705049ef9f9253f47010cb99b"
+    },
+    {
+      "file": "scans/runtime-image-scan.log",
+      "sha256": "d50964dd8cd5283047a9f6434597ebc09ad121a39c5cc198e9ef81ca5c57b5be"
+    },
+    {
+      "file": "scans/runtime.cdx.json",
+      "sha256": "d8c03bc52b5bd37ee990b8244ecf384535eab173345f2e9ee4e378d644d26c8d"
+    },
+    {
+      "file": "scans/sbom-sca.json",
+      "sha256": "109ae022c582f3dcaae8e229656a24c31147fe341e91cb61cb099beecbc4eb6a"
+    },
+    {
+      "file": "scans/sbom-sca.log",
+      "sha256": "a613b41282bf73b92a60ece5b80bd16b0440dc7b695cbbf819144eebe6597903"
+    },
+    {
+      "file": "scans/syft-version.json",
+      "sha256": "7bf9821a60aec6ff0b712273007941320493e2c91a2e7b85ecfa987b228c53bb"
+    },
+    {
+      "file": "scans/syft.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scans/test-nuget-sca.json",
+      "sha256": "98118d85e9bbc9b050c4f83caecc0d6c085379da223f881cb010dcc1c7e79164"
+    },
+    {
+      "file": "scans/test-nuget-sca.log",
+      "sha256": "6b533668d8a433c8ac0b9629a9867d69ee38af298da398140d97e3a5bcc62c31"
+    },
+    {
+      "file": "scans/trivy-db-metadata.json",
+      "sha256": "7ad7c613af83bcba5098e5a722fd8266fc434573964861d3aa06fcf6b2703385"
+    },
+    {
+      "file": "scans/trivy-version.txt",
+      "sha256": "2fb04a12c226acf161f0c4a03d9f11dbec84635c9c065b0d8f9dda18459d2c41"
+    },
+    {
+      "file": "tests/test.log",
+      "sha256": "b60d394c9bea942a7a0251f2b2ce2a85d98904ce1a54c67f552e68b1c797b995"
+    },
+    {
+      "file": "tests/tests.trx",
+      "sha256": "a8c8f20a02998387a49328d1eebfd8c4d3851ec2f6877bb3a53a6ae2e62787df"
+    }
+  ],
+  "final_static": {
+    "metadata": "final-static/run-info.txt",
+    "semgrep_version": "1.175.0",
+    "csharp_files": 18,
+    "rules": 27,
+    "findings": 0,
+    "parse_errors": 0,
+    "gitleaks_version": "8.30.1",
+    "publishable_findings": 0,
+    "history_findings": 0,
+    "snapshot_manifest": "final-static/publishable-manifest.json"
+  },
+  "report_inputs_sha256": [
+    {
+      "file": ".github/workflows/ci.yml",
+      "sha256": "78ad615534dd10caa4c85a1b783c6584b69cb2b1bcd67acc7ca2dff71dbf280b"
+    },
+    {
+      "file": "AI_USAGE.md",
+      "sha256": "bc72bf102d5b94f747b77effc49d782e5a197ffd79b08f37d24b1012b20d7b52"
+    },
+    {
+      "file": "AUTHS.md",
+      "sha256": "7f339037498289c5702267f62a569a4144fec89e4f555936c3fc11b7217b725d"
+    },
+    {
+      "file": "CONTRIBUTIONS.md",
+      "sha256": "5783b66930fb58a558387d457588c4d88aefb37fafb0b00c3b3d3cc889d3520c"
+    },
+    {
+      "file": "DESIGN_DECISIONS.md",
+      "sha256": "91136981b3aeda91384257a2373d4b4275617e46923681dcab1e12974972cfb8"
+    },
+    {
+      "file": "EVIDENCE_INDEX.md",
+      "sha256": "183452b7f90d06dd061818b67b2eb1d2a7b808362de993b92226a47a81fc0cec"
+    },
+    {
+      "file": "FINDINGS.md",
+      "sha256": "5f461e640a871da045ddc0927da7622e5562d86bb1eee4435ffbda6a577e976a"
+    },
+    {
+      "file": "LISTINGS.md",
+      "sha256": "06c02b544002006a955954035000b6d29144cdc2e320a47329d3458879743421"
+    },
+    {
+      "file": "PROJECT.md",
+      "sha256": "b6fb515adb62709f5c096d734c35c6e1aab7c1db5dab1852798b05828c23f58c"
+    },
+    {
+      "file": "README.md",
+      "sha256": "611864869e5b86c6a6bdcdd0d30e2257bd8a0d4ba835a38bbdd0456505de46f9"
+    },
+    {
+      "file": "RELEASE_DECISION.md",
+      "sha256": "ebf40f2b8e5c95afb00fa791be964b9458dbd68e2b3f90c360ce9615cde1bd7a"
+    },
+    {
+      "file": "ROOMS.md",
+      "sha256": "701bb1dcd15e041f2d22b521a54014b0508ca04622d5f9ff6a46d81439c233b7"
+    },
+    {
+      "file": "SECURITY_REQUIREMENTS.md",
+      "sha256": "00382f2889b6c8b4ca2371b66498d421c6391d5ddfaf9b262419f43e6402554e"
+    },
+    {
+      "file": "THREAT_MODEL.md",
+      "sha256": "3da5394d9ed68c050c6789ce1fca07a990ea31a144ba608012cd93abbafb632f"
+    },
+    {
+      "file": "VERIFYING.md",
+      "sha256": "4a3615f3ddd9eb3b95f32d3a12bec861b4cf17e49fae45a696772233e3c77614"
+    },
+    {
+      "file": "security/README.md",
+      "sha256": "5ce8966eed0e9d32b28295bdb0932c905638bd2203d2e754964c0d226e77b6be"
+    },
+    {
+      "file": "security/collect-components.sh",
+      "sha256": "0760885e0df5de9e287e2078dec31672a4455df065bdea2c216972eff020f51e"
+    },
+    {
+      "file": "security/csharp.yml",
+      "sha256": "112d3c3fd64f58b3cff14e4863e900dca6cfa43784f92411d1c93a25f7b62c93"
+    },
+    {
+      "file": "security/dast/run.py",
+      "sha256": "0e5777ffa47f636e6452b7a66cd0b63ba345d40999e5a5eefcafafa56cfef42f"
+    },
+    {
+      "file": "security/export-snapshot.py",
+      "sha256": "eb0a725ae50ca496ebc5909e03718fa70557c78305b1d4671940bf42668a4a01"
+    },
+    {
+      "file": "security/gitleaks.toml",
+      "sha256": "cb0bd8c8d82ce246175b996fde9cb1ebc2a4453aae319c134b2096f47a508c0b"
+    },
+    {
+      "file": "security/runtime-smoke.py",
+      "sha256": "0ff328ac93b73cd4dc30ba48856ea0ea084a3f2f289a7fb25f365dcac71982e9"
+    }
+  ],
+  "publication": {
+    "updated_at_utc": "2026-12-07T14:47:31.881365+00:00",
+    "release_decision": "Release of the local educational candidate, residual Medium/Low accepted by user.",
+    "ai_usage": "AI_USAGE.md updated for EK3 with explicit user authorization; S01-S05 unchanged.",
+    "plans_removed": [
+      "rbpo-mlbb-ek3-m2-plan.md",
+      "rbpo-mlbb-ek3-m3-plan.md"
+    ],
+    "scope": "Existing source_state and runtime/DAST timestamps describe original local collection before commit. Published product is identified by the same source hashes, patch and image ID.",
+    "ci_status": "Publication follows local verification; recorded remote baseline CI is historical."
+  }
+}

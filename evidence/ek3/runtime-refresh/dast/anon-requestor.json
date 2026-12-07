@@ -1,0 +1,138 @@
+[
+  {
+    "path": "/health",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "1",
+      "responseBody": "{\"status\":\"ready\"}",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 10:41:55 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 18\r\n\r\n",
+      "requestHeader": "GET http://app:8080/health HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "18",
+      "type": "15",
+      "timestamp": "1796640115977",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/listings",
+    "status": 401,
+    "message": {
+      "note": "",
+      "rtt": "1",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401 Unauthorized\r\nContent-Length: 0\r\nConnection: close\r\nDate: Mon, 07 Dec 2026 10:41:55 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/listings HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "19",
+      "type": "15",
+      "timestamp": "1796640115983",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/listings/e3e68832-4f74-4afe-b3b6-b32a6e09c640",
+    "status": 401,
+    "message": {
+      "note": "",
+      "rtt": "1",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401 Unauthorized\r\nContent-Length: 0\r\nConnection: close\r\nDate: Mon, 07 Dec 2026 10:41:55 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/listings/e3e68832-4f74-4afe-b3b6-b32a6e09c640 HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "20",
+      "type": "15",
+      "timestamp": "1796640115987",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/reservations/01a2ebfe-4e2d-4de3-b307-069077cf3086",
+    "status": 401,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401 Unauthorized\r\nContent-Length: 0\r\nConnection: close\r\nDate: Mon, 07 Dec 2026 10:41:55 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/reservations/01a2ebfe-4e2d-4de3-b307-069077cf3086 HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "21",
+      "type": "15",
+      "timestamp": "1796640115991",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/rooms",
+    "status": 401,
+    "message": {
+      "note": "",
+      "rtt": "1",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401 Unauthorized\r\nContent-Length: 0\r\nConnection: close\r\nDate: Mon, 07 Dec 2026 10:41:55 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/rooms HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "22",
+      "type": "15",
+      "timestamp": "1796640115996",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/rooms/b48df72d-0942-4550-b3f1-635771d6ffc4/availability",
+    "status": 401,
+    "message": {
+      "note": "",
+      "rtt": "1",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401 Unauthorized\r\nContent-Length: 0\r\nConnection: close\r\nDate: Mon, 07 Dec 2026 10:41:55 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/rooms/b48df72d-0942-4550-b3f1-635771d6ffc4/availability HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "23",
+      "type": "15",
+      "timestamp": "1796640116000",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/bookings/7fb6c120-ad0a-44a4-97bd-f770255b8797",
+    "status": 401,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401 Unauthorized\r\nContent-Length: 0\r\nConnection: close\r\nDate: Mon, 07 Dec 2026 10:41:56 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/bookings/7fb6c120-ad0a-44a4-97bd-f770255b8797 HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "24",
+      "type": "15",
+      "timestamp": "1796640116006",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/me/bookings",
+    "status": 401,
+    "message": {
+      "note": "",
+      "rtt": "1",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401 Unauthorized\r\nContent-Length: 0\r\nConnection: close\r\nDate: Mon, 07 Dec 2026 10:41:56 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/me/bookings HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\n\r\n",
+      "id": "25",
+      "type": "15",
+      "timestamp": "1796640116011",
+      "tags": []
+    }
+  }
+]

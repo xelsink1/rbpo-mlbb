@@ -1,0 +1,36 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a24fc8-f1ca-746f-ab7f-e00c39dcd9e4",
+  "CreatedAt": "2026-12-07T09:14:58.890291648Z",
+  "ArtifactName": "/src/src/WiseDubs.Api",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Npgsql@10.0.3",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@10.0.3",
+            "UID": "533a022f998a8180"
+          },
+          "Version": "10.0.3",
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 10
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    }
+  ]
+}

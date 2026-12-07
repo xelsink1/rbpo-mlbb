@@ -4,3 +4,10 @@ useDefault = true
 [[allowlists]]
 description = "Generated build and verification output"
 paths = ['''(^|/)(artifacts|bin|obj|TestResults)/''']
+
+[[allowlists]]
+description = "Verified product commit hash in public CI metadata, F-06"
+condition = "AND"
+paths = ['''(^|/)evidence/ek3/scans/ci/(jobs|summary)\.json$''']
+regexTarget = "secret"
+regexes = ['''^7bd1abef3ff4c6013957a3531ef83f7ac8095ca8$''']

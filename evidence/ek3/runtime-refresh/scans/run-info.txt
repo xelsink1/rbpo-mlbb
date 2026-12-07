@@ -1,0 +1,6 @@
+started_at=2026-12-07T10:39:46Z
+source_commit=7bd1abef3ff4c6013957a3531ef83f7ac8095ca8
+image_ref=wisedubs-ek3:runtime-refresh
+trivy_image=aquasec/trivy:0.76.2
+syft_image=anchore/syft:v1.57.1
+finished_at=2026-12-07T10:40:29Z

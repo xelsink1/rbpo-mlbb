@@ -1,0 +1,143 @@
+{
+  "commit": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+  "started_utc": "2026-12-07T09:30:44.058039+00:00",
+  "project": "wisedubs-ek3-dast",
+  "api_port": 18083,
+  "zap_api_port": 18084,
+  "app_image": "wisedubs-ek3:7bd1abe",
+  "app_image_id": "sha256:73e551d161bf77dd3294216def503e11585e991c686b7df4af3aa978e3c59b17",
+  "zap_image": "ghcr.io/zaproxy/zaproxy:stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+  "zap_image_id": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+  "zap_version": "2.17.1",
+  "seed_ids": {
+    "room": "e37e0508-d22b-40ff-bb15-1405705da89e",
+    "listing": "447124db-210d-4ca0-a287-1ccc4b55244d",
+    "reservation": "06f806fb-aa55-49c2-8111-f5bc692305ae",
+    "booking": "58557526-7a9b-4026-b868-7b4843c02f35"
+  },
+  "scope": [
+    "/health",
+    "/api/listings",
+    "/api/listings/447124db-210d-4ca0-a287-1ccc4b55244d",
+    "/api/reservations/06f806fb-aa55-49c2-8111-f5bc692305ae",
+    "/api/rooms",
+    "/api/rooms/e37e0508-d22b-40ff-bb15-1405705da89e/availability",
+    "/api/bookings/58557526-7a9b-4026-b868-7b4843c02f35",
+    "/api/me/bookings"
+  ],
+  "excluded": [
+    "/api/auth/*",
+    "non-GET application operations except POST /api/listings",
+    "UI",
+    "external hosts"
+  ],
+  "limits": {
+    "active_rules": [
+      "40012",
+      "40018"
+    ],
+    "threads_per_host": 1,
+    "rule_minutes": 1,
+    "scan_minutes": 1
+  },
+  "limitations": [
+    "Read routes and POST /api/listings text fields only; not complete method coverage",
+    "No active scanning of registration, login, logout or session fields",
+    "Business ownership, concurrency and role changes are primarily verified by integration tests",
+    "No release verdict is inferred from alerts or successful execution"
+  ],
+  "redaction": "Exact runtime database password, test password and three session tokens removed; Bearer [REDACTED] replaced in reports/logs",
+  "finished_utc": "2026-12-07T09:31:01.926778+00:00",
+  "runs": [
+    {
+      "mode": "anon",
+      "started_utc": "2026-12-07T09:30:44.116147+00:00",
+      "finished_utc": "2026-12-07T09:30:53.192474+00:00",
+      "scanner_completed": true,
+      "requestor_status_expected": 401,
+      "requestor_count": 8,
+      "active_scan_id": "0",
+      "active_scan_status": [
+        {
+          "time": "2026-12-07T09:30:46.866465+00:00",
+          "percent": 0
+        },
+        {
+          "time": "2026-12-07T09:30:47.877669+00:00",
+          "percent": 23
+        },
+        {
+          "time": "2026-12-07T09:30:48.881334+00:00",
+          "percent": 61
+        },
+        {
+          "time": "2026-12-07T09:30:49.890018+00:00",
+          "percent": 84
+        },
+        {
+          "time": "2026-12-07T09:30:50.900434+00:00",
+          "percent": 100
+        }
+      ],
+      "active_rules": [
+        "40012",
+        "40018"
+      ],
+      "active_payload_messages": 48,
+      "passive_queue_remaining": 0,
+      "alerts_by_risk": {
+        "Low": 1
+      },
+      "alert_instances": 1,
+      "import_result": {
+        "importFile": []
+      },
+      "final_requestor_status": 401
+    },
+    {
+      "mode": "auth",
+      "started_utc": "2026-12-07T09:30:53.192949+00:00",
+      "finished_utc": "2026-12-07T09:31:01.926576+00:00",
+      "scanner_completed": true,
+      "requestor_status_expected": 200,
+      "requestor_count": 8,
+      "active_scan_id": "0",
+      "active_scan_status": [
+        {
+          "time": "2026-12-07T09:30:55.744922+00:00",
+          "percent": 0
+        },
+        {
+          "time": "2026-12-07T09:30:56.752828+00:00",
+          "percent": 30
+        },
+        {
+          "time": "2026-12-07T09:30:57.762495+00:00",
+          "percent": 61
+        },
+        {
+          "time": "2026-12-07T09:30:58.770051+00:00",
+          "percent": 92
+        },
+        {
+          "time": "2026-12-07T09:30:59.781165+00:00",
+          "percent": 100
+        }
+      ],
+      "active_rules": [
+        "40012",
+        "40018"
+      ],
+      "active_payload_messages": 36,
+      "passive_queue_remaining": 0,
+      "alerts_by_risk": {
+        "Low": 9
+      },
+      "alert_instances": 9,
+      "import_result": {
+        "importFile": []
+      },
+      "final_requestor_status": 200
+    }
+  ]
+}

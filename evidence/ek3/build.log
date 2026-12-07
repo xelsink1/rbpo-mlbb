@@ -1,0 +1,49 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  89.09kB
+Step 1/13 : FROM mcr.microsoft.com/dotnet/sdk:10.0.401@sha256:e70cdb7f80b0348f5cb85f19a8f670fca061f033d57eed12fa003d58b0e06317 AS build
+ ---> e70cdb7f80b0
+Step 2/13 : WORKDIR /source
+ ---> Using cache
+ ---> 9e6f737db91a
+Step 3/13 : COPY src/WiseDubs.Api/WiseDubs.Api.csproj src/WiseDubs.Api/packages.lock.json src/WiseDubs.Api/
+ ---> Using cache
+ ---> 46289f0a4736
+Step 4/13 : RUN dotnet restore src/WiseDubs.Api/WiseDubs.Api.csproj --locked-mode
+ ---> Using cache
+ ---> 3de61db964dd
+Step 5/13 : COPY src/WiseDubs.Api/ src/WiseDubs.Api/
+ ---> 88c0fd086d2f
+Step 6/13 : RUN dotnet publish src/WiseDubs.Api/WiseDubs.Api.csproj --no-restore --configuration Release --output /publish
+ ---> Running in a66e78546b68
+  WiseDubs.Api -> /source/src/WiseDubs.Api/bin/Release/net10.0/WiseDubs.Api.dll
+  WiseDubs.Api -> /publish/
+ ---> Removed intermediate container a66e78546b68
+ ---> 145af924e655
+Step 7/13 : FROM mcr.microsoft.com/dotnet/aspnet:10.0.12@sha256:222759b391a1aaf241166672c8f99b2d4ada452e7b5319f3c6e8f265a37b5ad4 AS runtime
+ ---> 222759b391a1
+Step 8/13 : WORKDIR /app
+ ---> Using cache
+ ---> 1becae85e150
+Step 9/13 : COPY --from=build /publish .
+ ---> 3b44095b1305
+Step 10/13 : ENV ASPNETCORE_HTTP_PORTS=8080 ASPNETCORE_ENVIRONMENT=Production
+ ---> Running in 1c21266de45a
+ ---> Removed intermediate container 1c21266de45a
+ ---> ce3b553ad6e8
+Step 11/13 : USER $APP_UID
+ ---> Running in bebbf48cb2fb
+ ---> Removed intermediate container bebbf48cb2fb
+ ---> 409b945d5ed9
+Step 12/13 : EXPOSE 8080
+ ---> Running in abd08b2388c5
+ ---> Removed intermediate container abd08b2388c5
+ ---> 7089b59c199f
+Step 13/13 : ENTRYPOINT ["dotnet", "WiseDubs.Api.dll"]
+ ---> Running in cc0eb3459b1f
+ ---> Removed intermediate container cc0eb3459b1f
+ ---> 73e551d161bf
+Successfully built 73e551d161bf
+Successfully tagged wisedubs-ek3:7bd1abe

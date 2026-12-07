@@ -1,0 +1,3 @@
+{"id":"sha256:3e98f9636170d2e24bc44ba15aaed55ea66d181d828f0618873811dabbe5c0f9","tags":["wisedubs-ek3:runtime-refresh"],"digests":["wisedubs-ek3@sha256:3e98f9636170d2e24bc44ba15aaed55ea66d181d828f0618873811dabbe5c0f9"],"architecture":"arm64","os":"linux"}
+{"id":"sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb","tags":["aquasec/trivy:0.76.2"],"digests":["aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"],"architecture":"arm64","os":"linux"}
+{"id":"sha256:03215d0e98b661d0ecbc8575dbc14d65be1743b5de5df6410aecb7e80f95b060","tags":["anchore/syft:v1.57.1"],"digests":["anchore/syft@sha256:03215d0e98b661d0ecbc8575dbc14d65be1743b5de5df6410aecb7e80f95b060"],"architecture":"arm64","os":"linux"}

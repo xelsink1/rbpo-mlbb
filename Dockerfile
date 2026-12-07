@@ -5,7 +5,7 @@ RUN dotnet restore src/WiseDubs.Api/WiseDubs.Api.csproj --locked-mode
 COPY src/WiseDubs.Api/ src/WiseDubs.Api/
 RUN dotnet publish src/WiseDubs.Api/WiseDubs.Api.csproj --no-restore --configuration Release --output /publish
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.12@sha256:222759b391a1aaf241166672c8f99b2d4ada452e7b5319f3c6e8f265a37b5ad4 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.15-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5 AS runtime
 WORKDIR /app
 COPY --from=build /publish .
 ENV ASPNETCORE_HTTP_PORTS=8080 ASPNETCORE_ENVIRONMENT=Production

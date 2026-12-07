@@ -1,0 +1,761 @@
+{
+  "scope": "Exact exported scan inputs; scanner outputs and aggregate metadata added afterwards.",
+  "files": [
+    {
+      "file": ".dockerignore",
+      "sha256": "d754c437b87d79692fb35281aacfbd0177219cccd834a628a1ff1b55f7fa1bc6"
+    },
+    {
+      "file": ".env.example",
+      "sha256": "624908e4ef3cec9f0148f768db3623a28d64bf7a105c31b131d3e61a751fa444"
+    },
+    {
+      "file": ".github/workflows/ci.yml",
+      "sha256": "78ad615534dd10caa4c85a1b783c6584b69cb2b1bcd67acc7ca2dff71dbf280b"
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "3f15e4e9d325f9962b20a4de6e8acc537657608490e9ea7200b501cbb4cd2d5e"
+    },
+    {
+      "file": ".semgrepignore",
+      "sha256": "2540ecaf58e25dee2bea883d8563ba24f686c857b3a9c0ccbaf4ceda633ac3e7"
+    },
+    {
+      "file": "AI_USAGE.md",
+      "sha256": "04d34ccfb923c1730b02b5b82363bc33120c5b611cc543cf228d9bb86a26205e"
+    },
+    {
+      "file": "AUTHS.md",
+      "sha256": "7f339037498289c5702267f62a569a4144fec89e4f555936c3fc11b7217b725d"
+    },
+    {
+      "file": "CONTRIBUTIONS.md",
+      "sha256": "ed59c0622e4dd758dc0f27d177af4970736d3db13a51762a630723d378c7adf5"
+    },
+    {
+      "file": "DESIGN_DECISIONS.md",
+      "sha256": "91136981b3aeda91384257a2373d4b4275617e46923681dcab1e12974972cfb8"
+    },
+    {
+      "file": "Dockerfile",
+      "sha256": "43732dad716e256c7ad8559e3501feb351443e362853a56401b5e15908a9262c"
+    },
+    {
+      "file": "EVIDENCE_INDEX.md",
+      "sha256": "fb8f5485876c7ac344d459aae52117e039bc2f8fc16f2bfe3735ead9077cee47"
+    },
+    {
+      "file": "FINDINGS.md",
+      "sha256": "d0806eb8843a163efed9a8a8d0fec6fc1709855cb12230516e1b21965faf2ee4"
+    },
+    {
+      "file": "LISTINGS.md",
+      "sha256": "06c02b544002006a955954035000b6d29144cdc2e320a47329d3458879743421"
+    },
+    {
+      "file": "PROJECT.md",
+      "sha256": "b6fb515adb62709f5c096d734c35c6e1aab7c1db5dab1852798b05828c23f58c"
+    },
+    {
+      "file": "README.md",
+      "sha256": "ceaa5ccc039a8c290610fbdd153899f4423a0b0a499132ebfefd6418b340ce05"
+    },
+    {
+      "file": "RELEASE_DECISION.md",
+      "sha256": "d4853c33c2f9d682e46ef14390cf412467aca6d4ea09464ad4a0c597c7613f64"
+    },
+    {
+      "file": "ROOMS.md",
+      "sha256": "701bb1dcd15e041f2d22b521a54014b0508ca04622d5f9ff6a46d81439c233b7"
+    },
+    {
+      "file": "SECURITY_REQUIREMENTS.md",
+      "sha256": "00382f2889b6c8b4ca2371b66498d421c6391d5ddfaf9b262419f43e6402554e"
+    },
+    {
+      "file": "THREAT_MODEL.md",
+      "sha256": "3da5394d9ed68c050c6789ce1fca07a990ea31a144ba608012cd93abbafb632f"
+    },
+    {
+      "file": "VERIFYING.md",
+      "sha256": "22b7efa69dd024c1cb09dd637e2798f56eeba86c65dc5c915fbcab5badfdf0b3"
+    },
+    {
+      "file": "WiseDubs.sln",
+      "sha256": "33106ef2977a860cc447796f678ad1958abe684b9f11ac50f2d3b35ec8074cec"
+    },
+    {
+      "file": "compose.test.yaml",
+      "sha256": "f13a484ae936025a171f2521c68d3f2ac418064dd307826adc8076d6a1cfab1f"
+    },
+    {
+      "file": "compose.yaml",
+      "sha256": "a02fcd699640f932a526b4948be1d5a957c4d83d79a55c85f500235f88c8bd2f"
+    },
+    {
+      "file": "evidence/ek3/build.log",
+      "sha256": "ca97f2011486f8a973de0ed1546a246205c4e1ef25de6072fd5e68eefbaefdbf"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-active-jobs.json",
+      "sha256": "e7d6bf3d9e76cd8d1701c38ca6c6a00bcfc5eb01dd5ae82c9a79409c49441776"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-alerts.json",
+      "sha256": "6c483b025f3c3e8a754cd42cd7993d097a43daa6839251997540ab51d4af98ee"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-final-requestor.json",
+      "sha256": "3dc8f3a2e19899d8797597bf36fefe9b5e060057cc9d36339cd3797f262a1593"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-import.json",
+      "sha256": "ac4de3c68957a14954929f91e3ce1f8df47b4c962326d2322f37b5d0ac4460b1"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-report.html",
+      "sha256": "9ac793014511673f02e1fe36e07327287a45d548b044676c70760df4db720753"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-report.json",
+      "sha256": "2f9b7b3983cf7f896186efafec953b9fb0a93e1500c21797907e1eb367c7b778"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-requestor.json",
+      "sha256": "fb7bc8e69466b51d45f74d8d2ad4c9ad6e01471f82a6bc2c51b1ac141483269c"
+    },
+    {
+      "file": "evidence/ek3/dast/anon-run.json",
+      "sha256": "fa8ba4e7e1b7ea557838c109c890c9d5ab4b93dc6330856cf22556164e1c6ef7"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-active-jobs.json",
+      "sha256": "f4e75c95185547565b73df9f1188eee7836721d7f6b849f397e84bc5d1a93616"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-alerts.json",
+      "sha256": "be254bb0e2c5d7ff337ed8b760588dd309ee2dbb6bb55c7cebff43b5e0931bc9"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-final-requestor.json",
+      "sha256": "47a180f4ca65aae44e48c1b91e4adcbbcf832c3520d0d714c357a7c276ebcb54"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-import.json",
+      "sha256": "ac4de3c68957a14954929f91e3ce1f8df47b4c962326d2322f37b5d0ac4460b1"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-report.html",
+      "sha256": "bd03c3cfe166cbe5414c3ff15bbf95e33a1d6f250ab9d6694ddaa9a2f683386e"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-report.json",
+      "sha256": "1bf893d1c2d13892ecebf08224e7f1e59cf7c1b83add1d5ac16af8155f9fb69a"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-requestor.json",
+      "sha256": "827f3fc28d9c353b8729b64856c3cdfa68bc5d8064dcad5bbd447c8261ecce92"
+    },
+    {
+      "file": "evidence/ek3/dast/auth-run.json",
+      "sha256": "43be6bbb8a43832077a79e38bb64e214bc1bf227409f3e6c2434717d43697ee0"
+    },
+    {
+      "file": "evidence/ek3/dast/compose.yaml",
+      "sha256": "dcf67140e933c49aa73a75f64e25be216827d4ad25e0b31b22378b53e37d5d7b"
+    },
+    {
+      "file": "evidence/ek3/dast/metadata.json",
+      "sha256": "39b6b96c3035a803b71107249e6552f451e0954a4dff1ac852fc1a39a6fe3e41"
+    },
+    {
+      "file": "evidence/ek3/dast/openapi.json",
+      "sha256": "190603eab00790419bf98a0ca8b80e2ab610b2139b0fafbf9358c3a76384708f"
+    },
+    {
+      "file": "evidence/ek3/dast/sha256.json",
+      "sha256": "44e68d93dd54cc0cd0ea5022e9bb0671bc0fddef2383c4bc8d459d08abbd1e32"
+    },
+    {
+      "file": "evidence/ek3/dast/zap.log",
+      "sha256": "b3c9f48b92f816edc24131d1bd26f988fd155bb570c6e1cd766121d1d648ceb3"
+    },
+    {
+      "file": "evidence/ek3/final-static/gitleaks-before.json",
+      "sha256": "9fb444e5057083dc2cb1d374e8051384b64495986323f60007b0885a4085f4eb"
+    },
+    {
+      "file": "evidence/ek3/final-static/gitleaks-files.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "evidence/ek3/final-static/gitleaks-files.log",
+      "sha256": "baaf6ddda6d9f85413c5b6777a7894950e40c3b8b9e25593f06aa5a541e95819"
+    },
+    {
+      "file": "evidence/ek3/final-static/gitleaks-history.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "evidence/ek3/final-static/gitleaks-history.log",
+      "sha256": "8904d63a9f6883e14c23de2948ba4adf411314c7a782ba3495152727b7bc0687"
+    },
+    {
+      "file": "evidence/ek3/final-static/publishable-manifest.json",
+      "sha256": "3355d6b3a985d8a5a33bc411c93d0d8c45d718f7a60e6dd8adbf6a28da27d1ea"
+    },
+    {
+      "file": "evidence/ek3/final-static/run-info.txt",
+      "sha256": "3ec6d9b54691661ad9bf59c25f17d02f790387f456c2217a7d2cf78871af0975"
+    },
+    {
+      "file": "evidence/ek3/final-static/semgrep.json",
+      "sha256": "ef98e79530b13fc52984c86f6d5bbb0cb4b4c1593226f25a622b1cc14ba34b6d"
+    },
+    {
+      "file": "evidence/ek3/final-static/semgrep.log",
+      "sha256": "2908c15005e1d184f0d52f95d6f73546b7bde1e94be424986750cfa400c1ad31"
+    },
+    {
+      "file": "evidence/ek3/final-static/source-sha256.txt",
+      "sha256": "032f694eab55b2700ceddb543c8be98e9b6132df12f3e3e375a7ea427614338f"
+    },
+    {
+      "file": "evidence/ek3/run-info.json",
+      "sha256": "75daac2f3e38350161adc87f3bc1b3aa2b6aeac4e9a65f581d70dc8420011124"
+    },
+    {
+      "file": "evidence/ek3/runtime/replay.json",
+      "sha256": "c66da712768cfed540077dd5de98c9abe279b024e0ce4223a70824572454eb6c"
+    },
+    {
+      "file": "evidence/ek3/runtime/smoke.json",
+      "sha256": "f05536c3387107ab48fe1e6f1adf7dcc4894ec4cfeb60e3e67d98078f156c9e4"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/base-image.json",
+      "sha256": "8994f45209ad005ff8ff4f958df7d77895489323e1af88a66379fed1e43af126"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/base-manifest.json",
+      "sha256": "247bef5f35004c09aa703bdb42c3832e512d79259d059ab3daf2a840b1736259"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/before-after.json",
+      "sha256": "9705be3d63e768e3475e543cc02b89804631941f41a55abeb37c9e38e82c2d88"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/build.log",
+      "sha256": "fdaf9d856426d42b90d4feaa1caf4e0b1f87a2bc3829c8fd1a8b5f347bbab83c"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-active-jobs.json",
+      "sha256": "e7d6bf3d9e76cd8d1701c38ca6c6a00bcfc5eb01dd5ae82c9a79409c49441776"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-alerts.json",
+      "sha256": "6c483b025f3c3e8a754cd42cd7993d097a43daa6839251997540ab51d4af98ee"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-final-requestor.json",
+      "sha256": "1849bd8ce8ee6932b25ca776423a233eaeceed04ed77966a60953839d57703ea"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-import.json",
+      "sha256": "ac4de3c68957a14954929f91e3ce1f8df47b4c962326d2322f37b5d0ac4460b1"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-report.html",
+      "sha256": "98a25ebbfb0c1769abc6eb1bc57bd41bccbd12a20408b18ded7404d7f981afe9"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-report.json",
+      "sha256": "2f2aeeadd921b77de911be0b389c859fd8143f0758e969ff435673921d3b315a"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-requestor.json",
+      "sha256": "c3a6c9fdcc23daab07a294457eb61cf9834a696264c3be85d44aeafc66d37421"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/anon-run.json",
+      "sha256": "3b7abbf7b1b273a945f76c22b774aa86ce9b218641bde2b679d208f21cdeed7b"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-active-jobs.json",
+      "sha256": "f4e75c95185547565b73df9f1188eee7836721d7f6b849f397e84bc5d1a93616"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-alerts.json",
+      "sha256": "d0a8ae3e24051d34eb15c68213e1b115285be9090fdf56b7c5e6469b7c7773a5"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-final-requestor.json",
+      "sha256": "5e31de8020ad005676a0c1c1ae698dc96bb726c94c3f7730c1e96108466e0d90"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-import.json",
+      "sha256": "ac4de3c68957a14954929f91e3ce1f8df47b4c962326d2322f37b5d0ac4460b1"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-report.html",
+      "sha256": "5c13c4c0e7fe1a5e0d560b50d4cc24d64b2fcfe64ec974d371b70eb2587c6a41"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-report.json",
+      "sha256": "9ce8437dd8358e2eb91ede23e701d0a2ebac72f92d7e6fc32e1aecc77762c98c"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-requestor.json",
+      "sha256": "a4824e38ec385fe92019254464d43d61f9ef5ef5d3c9c1fd0017ec0b29012170"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/auth-run.json",
+      "sha256": "dfac34bb2ebf07cef6916663fef6996d8f811b9cf532d2bdae38bb5c1af39036"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/compose.yaml",
+      "sha256": "d78a7e3b5b37575949353555034fd17876d1f17a779957c3c87331146ed07aa8"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/metadata.json",
+      "sha256": "d01517655246ba4e14cc49efed5cd6bd028353616f240413bf2c0866fc783cc3"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/openapi.json",
+      "sha256": "9a5006d4a2247a11d83e224f36642043f7e0f69cb0eacae5ad0cca4086f91c3b"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/sha256.json",
+      "sha256": "72d4b2ea1171fa7f84f47e8dd3c914ef8fc2430c6f66c64f1889f094d43e2ff2"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/dast/zap.log",
+      "sha256": "e004a1a0d10ef6a9f91f6aacce9c2e411be21c607302866973f5057efb1d2055"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/product.patch",
+      "sha256": "4b56f97a768db37d54727c8c068a884ec492a1713d8496f75164102133afd54e"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/run-info.json",
+      "sha256": "ac1aa5b84b09486dde7360a6a545fd3a93611e22d841ff67f6b587d8b4b3287f"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/runtime-smoke.json",
+      "sha256": "efdb6aa28b0648126d102fb6554068a6bdf381053edeeed9ba7ba91d242800ba"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/image-vs-sbom-comparison.json",
+      "sha256": "45e262fd04c198ef38da2ea4002b057d1c071ace9e2f195e86cac1819fbe9711"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/images.jsonl",
+      "sha256": "2cf02468e7c8716b5ad4f531f9120552668bd7765568b32e7e1b012aea1e1b49"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/manifest-sha256.txt",
+      "sha256": "71ab4ab6fbc152a03892a031820afddaf38a29a8077cf4e379eabb57566e45f4"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/manifests/runtime/WiseDubs.Api.csproj",
+      "sha256": "78e52ed7c335aff08c1ebe99d7ef2fb9f818541c4e86eafdfb875abca695d763"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/manifests/runtime/packages.lock.json",
+      "sha256": "3fad66c6b0501278ed705539cd024cbc03d0ae18a78d2d59c01dcc2389ffa527"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/manifests/tests/WiseDubs.Api.Tests.csproj",
+      "sha256": "b3aae511859bcd861b277815c4aa3016ff8f3fa1bc86c3fcd47fb686e87fd040"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/manifests/tests/packages.lock.json",
+      "sha256": "dedcb2230693e45fb0297b3d8d93086913bf90a0b1bc204f1040d6988b7b1a9c"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/nuget-sca.json",
+      "sha256": "c49e264ffc5b460906837bae9690a33517ff591d3cf0bf38b17fce9e268481d1"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/nuget-sca.log",
+      "sha256": "d5a4064db264518662cddeac7dcb535a1982d802e045192dd7f7e9e7aef7c008"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/run-info.txt",
+      "sha256": "42ae24446089b5596fe63f0a867fb19d627322190b9cda594c9c68ecbc0048c9"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/runtime-image-scan.json",
+      "sha256": "b0ecf6b0dba792d57277a4e4a3dec6ea5e6ecc1705049ef9f9253f47010cb99b"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/runtime-image-scan.log",
+      "sha256": "d50964dd8cd5283047a9f6434597ebc09ad121a39c5cc198e9ef81ca5c57b5be"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/runtime.cdx.json",
+      "sha256": "d8c03bc52b5bd37ee990b8244ecf384535eab173345f2e9ee4e378d644d26c8d"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/sbom-sca.json",
+      "sha256": "109ae022c582f3dcaae8e229656a24c31147fe341e91cb61cb099beecbc4eb6a"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/sbom-sca.log",
+      "sha256": "a613b41282bf73b92a60ece5b80bd16b0440dc7b695cbbf819144eebe6597903"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/syft-version.json",
+      "sha256": "7bf9821a60aec6ff0b712273007941320493e2c91a2e7b85ecfa987b228c53bb"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/syft.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/test-nuget-sca.json",
+      "sha256": "98118d85e9bbc9b050c4f83caecc0d6c085379da223f881cb010dcc1c7e79164"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/test-nuget-sca.log",
+      "sha256": "6b533668d8a433c8ac0b9629a9867d69ee38af298da398140d97e3a5bcc62c31"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/trivy-db-metadata.json",
+      "sha256": "7ad7c613af83bcba5098e5a722fd8266fc434573964861d3aa06fcf6b2703385"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/scans/trivy-version.txt",
+      "sha256": "2fb04a12c226acf161f0c4a03d9f11dbec84635c9c065b0d8f9dda18459d2c41"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/tests/test.log",
+      "sha256": "b60d394c9bea942a7a0251f2b2ce2a85d98904ce1a54c67f552e68b1c797b995"
+    },
+    {
+      "file": "evidence/ek3/runtime-refresh/tests/tests.trx",
+      "sha256": "a8c8f20a02998387a49328d1eebfd8c4d3851ec2f6877bb3a53a6ae2e62787df"
+    },
+    {
+      "file": "evidence/ek3/scans/advisories/GHSA-fpq8-4vhr-rcxx.json",
+      "sha256": "15530418a6502fbd41473f6e92dd674ba1a2f0dc09f392946e7fb63e15a57b51"
+    },
+    {
+      "file": "evidence/ek3/scans/advisories/GHSA-rv87-ccxw-8ggf.json",
+      "sha256": "2edd42f2baf28ce07c4b43857de9bd8896856eac2cf8f440e3f9f13af8bca91f"
+    },
+    {
+      "file": "evidence/ek3/scans/ci/artifacts.json",
+      "sha256": "4876a356a98b4514c812fff7b76fe07ec4cfebe32722a18716af00c214f31501"
+    },
+    {
+      "file": "evidence/ek3/scans/ci/jobs.json",
+      "sha256": "afd84da402da4ff4a6e8bfd353ab19a05e4ef5b7798916b9aab3e5d7a75283f0"
+    },
+    {
+      "file": "evidence/ek3/scans/ci/runs.json",
+      "sha256": "d0da54b3bdc8733670b149c837dc1cd85d31fdd5dc34281fda60bd36685ed9b5"
+    },
+    {
+      "file": "evidence/ek3/scans/ci/summary.json",
+      "sha256": "212a0af3312e1960711ad496887b57b8e4acc7806ccc2def66da1c193fa7c835"
+    },
+    {
+      "file": "evidence/ek3/scans/image-inspect.jsonl",
+      "sha256": "0b7a624d9efad78c7101e7bf153deba239a95ee32df067800e9a581ab971a115"
+    },
+    {
+      "file": "evidence/ek3/scans/image-vs-sbom-comparison.json",
+      "sha256": "84b4674173c8256dec28984e0ebba8e7d97f2a1fed6deb7f7e2d5c6ae62ffef5"
+    },
+    {
+      "file": "evidence/ek3/scans/nuget-dependencies.json",
+      "sha256": "f572e5feb3a44726d9e094e3dc2993c15705ff953e416ee2cbe83d197a878bae"
+    },
+    {
+      "file": "evidence/ek3/scans/nuget-sca.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "evidence/ek3/scans/nuget-sca.json",
+      "sha256": "8b1acd2e3c5223555d9801dc636d3367df9efa82933481df560858411b8373cf"
+    },
+    {
+      "file": "evidence/ek3/scans/nuget-sca.log",
+      "sha256": "b09666b7ef411a8bd19819ab8e2501cf4fd31a6e150146f91dba39af3d55cec9"
+    },
+    {
+      "file": "evidence/ek3/scans/publishable-manifest.json",
+      "sha256": "24e35d61d83399c154c9e9f25e19ecef4096750fefe9fcabe8f0a54a3e403822"
+    },
+    {
+      "file": "evidence/ek3/scans/run-info.json",
+      "sha256": "c895c62b6dc1a37065affed4f050757364e9f83c18fa29bf6e899244c1579b0d"
+    },
+    {
+      "file": "evidence/ek3/scans/runtime-findings-summary.json",
+      "sha256": "c04ca085a460bc86ea6fe1941b2e9d3be4da57164ce4e8054cb7b2076c512173"
+    },
+    {
+      "file": "evidence/ek3/scans/runtime-image-scan.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "evidence/ek3/scans/runtime-image-scan.json",
+      "sha256": "a06bf3172ba7e8f7d8ca8bc9964d0fb44c2300004ae3abf13d8cb5557f9a7a47"
+    },
+    {
+      "file": "evidence/ek3/scans/runtime-image-scan.log",
+      "sha256": "b5055870594846c71bbed2f451c60911845baf1438cbb4d637c877f9b2f0e423"
+    },
+    {
+      "file": "evidence/ek3/scans/runtime.cdx.json",
+      "sha256": "4a6a6e572a95b9bb0867ec1ef8896088ba29746b44b1d69e7dd2708e20494b16"
+    },
+    {
+      "file": "evidence/ek3/scans/sbom-sca.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "evidence/ek3/scans/sbom-sca.json",
+      "sha256": "d0c280d6ce0649b1f0efa615670fc081bada964f39068575be3bd8c238fda2a6"
+    },
+    {
+      "file": "evidence/ek3/scans/sbom-sca.log",
+      "sha256": "be34492ddb3b8b99df85ac9c9d3a46f66e7f520a6b68f8a9999e3955291e1937"
+    },
+    {
+      "file": "evidence/ek3/scans/static/gitleaks-files.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "evidence/ek3/scans/static/gitleaks-files.log",
+      "sha256": "9b2fa96464674e1ae02a6e6534f5067610057f62849df55d4a5384f2f74d1193"
+    },
+    {
+      "file": "evidence/ek3/scans/static/gitleaks-history.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "evidence/ek3/scans/static/gitleaks-history.log",
+      "sha256": "107f2c5c67f269d23a55e3014d7bde812b1e4caae9c383423607f5c889fd82cb"
+    },
+    {
+      "file": "evidence/ek3/scans/static/run-info.txt",
+      "sha256": "8c3b66f385ff3eb7374f34ac1f1030f6dbb3457674d1afaf72d727d764b655cd"
+    },
+    {
+      "file": "evidence/ek3/scans/static/semgrep.json",
+      "sha256": "7623af79f270c29ab7a0add6797ec6e0824237a3d8829d91cb7b9c80abf52018"
+    },
+    {
+      "file": "evidence/ek3/scans/static/semgrep.log",
+      "sha256": "2908c15005e1d184f0d52f95d6f73546b7bde1e94be424986750cfa400c1ad31"
+    },
+    {
+      "file": "evidence/ek3/scans/static/source-sha256.txt",
+      "sha256": "6baf5d01042084ed7e4673d4487fc933ac6c75527a79b5c0382ed2297fc29133"
+    },
+    {
+      "file": "evidence/ek3/scans/syft.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "evidence/ek3/scans/syft.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "evidence/ek3/scans/test-nuget-sca.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "file": "evidence/ek3/scans/test-nuget-sca.json",
+      "sha256": "bdcd2e87bde13cb4c643bc1ea07d91fe23c243b078147632e4e248fb116f93b9"
+    },
+    {
+      "file": "evidence/ek3/scans/test-nuget-sca.log",
+      "sha256": "67d801acb1f455f600dedc96b9f4dc3f6076c78b05a8ab7dbdb960d87e5486c7"
+    },
+    {
+      "file": "evidence/ek3/scans/tool-versions/syft.json",
+      "sha256": "7bf9821a60aec6ff0b712273007941320493e2c91a2e7b85ecfa987b228c53bb"
+    },
+    {
+      "file": "evidence/ek3/scans/tool-versions/trivy.txt",
+      "sha256": "dc7823a094d3b9c8cfbebf557d74305687ee39a17d100186e65556709fdfe53d"
+    },
+    {
+      "file": "evidence/ek3/scans/trivy-db-metadata.json",
+      "sha256": "a94db43b0737311128d6680df090067324dbf2f5190151cfe54202d3aa28c0d3"
+    },
+    {
+      "file": "evidence/ek3/tests.trx",
+      "sha256": "71ebb9852c883a07ba18e87cf4bc6ac8fbbf739a42b4819499a05fb03138365c"
+    },
+    {
+      "file": "evidence/ek3/timezone/before.trx",
+      "sha256": "c9296baa7d7c1afab296ea9c1a2751ab8df82a275e8e232da1a8e5daa303f17f"
+    },
+    {
+      "file": "evidence/m1/gitleaks-files.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "evidence/m1/gitleaks-final-files.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "evidence/m1/gitleaks-history.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "evidence/m1/gitleaks-metadata-before.json",
+      "sha256": "65b04323f40497991cfe21df7e0c199ce71296383bc1550f4d303364f0889b54"
+    },
+    {
+      "file": "evidence/m1/run-info.json",
+      "sha256": "c6ebffedf8f61d86ab66de83609bd716a0727c118870a75bf42bfcc9d76d6555"
+    },
+    {
+      "file": "evidence/m1/semgrep.json",
+      "sha256": "1ef92ea87d930355b51172816903ccf8cc63d030cdcd222af60b92191ec1a74f"
+    },
+    {
+      "file": "evidence/m1/smoke.json",
+      "sha256": "1b804f06875ba4d7dddb442128e643a035adf849edb6a391f7d00794d19e9ec1"
+    },
+    {
+      "file": "evidence/m1/source-sha256.txt",
+      "sha256": "9c05b3a90f300acec7e301779a3d5f526b478561d18f2b33d836c1eeea71f382"
+    },
+    {
+      "file": "evidence/m1/tests.trx",
+      "sha256": "8e8802fc60305e4baecbd2ea0d4a189e07f1d7e4d0e9ebd95ab73c3c2383369c"
+    },
+    {
+      "file": "scripts/check-security.sh",
+      "sha256": "6402014d336f028a87c14fdabdefac484be03a742dbf9ec524babe4bb7457bf1"
+    },
+    {
+      "file": "scripts/verify.ps1",
+      "sha256": "c46281b7ecb6c4af29a42698f614f4c25087538eb95af8fb1063f7ffad16b170"
+    },
+    {
+      "file": "security/README.md",
+      "sha256": "5ce8966eed0e9d32b28295bdb0932c905638bd2203d2e754964c0d226e77b6be"
+    },
+    {
+      "file": "security/collect-components.sh",
+      "sha256": "0760885e0df5de9e287e2078dec31672a4455df065bdea2c216972eff020f51e"
+    },
+    {
+      "file": "security/csharp.yml",
+      "sha256": "112d3c3fd64f58b3cff14e4863e900dca6cfa43784f92411d1c93a25f7b62c93"
+    },
+    {
+      "file": "security/dast/run.py",
+      "sha256": "0e5777ffa47f636e6452b7a66cd0b63ba345d40999e5a5eefcafafa56cfef42f"
+    },
+    {
+      "file": "security/export-snapshot.py",
+      "sha256": "eb0a725ae50ca496ebc5909e03718fa70557c78305b1d4671940bf42668a4a01"
+    },
+    {
+      "file": "security/gitleaks.toml",
+      "sha256": "cb0bd8c8d82ce246175b996fde9cb1ebc2a4453aae319c134b2096f47a508c0b"
+    },
+    {
+      "file": "security/runtime-smoke.py",
+      "sha256": "0ff328ac93b73cd4dc30ba48856ea0ea084a3f2f289a7fb25f365dcac71982e9"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AccountModels.cs",
+      "sha256": "692ddf4d95d8ec3cee6aa5a6f75e4b3025bba00f510272847042cd766723b9e0"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AccountStore.cs",
+      "sha256": "4b68ba171abce00d66a53db52b225ad89811190e32b708ce14857f5c780b4cdb"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/AuthEndpoints.cs",
+      "sha256": "282a5ef65d18f9ac97ef20e415410641df1d594af27aef9b4ebbe8c58222b734"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/SessionAuthenticationHandler.cs",
+      "sha256": "9eae2682c9a520b1912467a068b3819e402163a576ce288ffcc6bfd2112a4606"
+    },
+    {
+      "file": "src/WiseDubs.Api/Accounts/Tokens.cs",
+      "sha256": "a3a61e9e0ccb5660a2110d2200c2682950e814082a5f9cdbc52ecdda2480b8f3"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingEndpoints.cs",
+      "sha256": "637cd0138e4bfefd04e86c760d0371fb75b776e19132913826b71da171558166"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingModels.cs",
+      "sha256": "a5873124b4075baaeaa5124b921b5ff3daebd9310b8878c1a6d2e76d9844cd2b"
+    },
+    {
+      "file": "src/WiseDubs.Api/Bookings/BookingStore.cs",
+      "sha256": "33977c151c826ab98fe2f67c842f2a7ff96c6fe5872ebadf6297ab879899e5a5"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingEndpoints.cs",
+      "sha256": "a69ca606d768986549350fc51442afc93a384e8bc3b932bed04574a3f2d22811"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingModels.cs",
+      "sha256": "cecc3e628d0fe7188a476144e3192c662e49fbd76a8b002679330d8d4cf1dea8"
+    },
+    {
+      "file": "src/WiseDubs.Api/Listings/ListingStore.cs",
+      "sha256": "be391cffc64266e0ce338b4f02243ba4b6633374746ec0a0992efd4658f6d158"
+    },
+    {
+      "file": "src/WiseDubs.Api/Program.cs",
+      "sha256": "243a8419732a9617914d8696e73fba431ed7ef5b65b146e4853ab051d5a0138f"
+    },
+    {
+      "file": "src/WiseDubs.Api/WiseDubs.Api.csproj",
+      "sha256": "78e52ed7c335aff08c1ebe99d7ef2fb9f818541c4e86eafdfb875abca695d763"
+    },
+    {
+      "file": "src/WiseDubs.Api/packages.lock.json",
+      "sha256": "3fad66c6b0501278ed705539cd024cbc03d0ae18a78d2d59c01dcc2389ffa527"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/AuthApp.cs",
+      "sha256": "24596dd883f22582c7da36066367ed1ddd529af3af1c877ba56885edfb50ad5d"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/AuthTests.cs",
+      "sha256": "b382d43b7b7db51c31bf3709259cfcb514a427fce3cb4684a73e3ef9aacfe4ef"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/BookingTests.cs",
+      "sha256": "28442979698eae29a304bb29026332ccdf9ebe8e31fca4e288e4e7445c19afd9"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/DatabaseCollection.cs",
+      "sha256": "082feb2c96259f53f7780c5dd30829006e09fb0dab6edc181b3a38d2820c781c"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/ListingApp.cs",
+      "sha256": "0320360fead972d8394c76304a3eeedd3c3c50f78a1b29ebd7d6146cb2a27018"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/ListingTests.cs",
+      "sha256": "88266e813eb6731d9012006f22ebff86124deca0cd11f552a4e39a2aa885afa2"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj",
+      "sha256": "b3aae511859bcd861b277815c4aa3016ff8f3fa1bc86c3fcd47fb686e87fd040"
+    },
+    {
+      "file": "tests/WiseDubs.Api.Tests/packages.lock.json",
+      "sha256": "dedcb2230693e45fb0297b3d8d93086913bf90a0b1bc204f1040d6988b7b1a9c"
+    }
+  ]
+}

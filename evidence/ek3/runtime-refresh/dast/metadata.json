@@ -1,0 +1,143 @@
+{
+  "commit": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+  "product_diff_sha256": "4b56f97a768db37d54727c8c068a884ec492a1713d8496f75164102133afd54e",
+  "source_state": "working tree with recorded product diff",
+  "started_utc": "2026-12-07T10:41:55.220585+00:00",
+  "project": "wisedubs-ek3-dast",
+  "api_port": 18083,
+  "zap_api_port": 18084,
+  "app_image": "wisedubs-ek3:runtime-refresh",
+  "app_image_id": "sha256:3e98f9636170d2e24bc44ba15aaed55ea66d181d828f0618873811dabbe5c0f9",
+  "zap_image": "ghcr.io/zaproxy/zaproxy:stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+  "zap_image_id": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+  "zap_version": "2.17.1",
+  "seed_ids": {
+    "room": "b48df72d-0942-4550-b3f1-635771d6ffc4",
+    "listing": "e3e68832-4f74-4afe-b3b6-b32a6e09c640",
+    "reservation": "01a2ebfe-4e2d-4de3-b307-069077cf3086",
+    "booking": "7fb6c120-ad0a-44a4-97bd-f770255b8797"
+  },
+  "scope": [
+    "/health",
+    "/api/listings",
+    "/api/listings/e3e68832-4f74-4afe-b3b6-b32a6e09c640",
+    "/api/reservations/01a2ebfe-4e2d-4de3-b307-069077cf3086",
+    "/api/rooms",
+    "/api/rooms/b48df72d-0942-4550-b3f1-635771d6ffc4/availability",
+    "/api/bookings/7fb6c120-ad0a-44a4-97bd-f770255b8797",
+    "/api/me/bookings"
+  ],
+  "excluded": [
+    "/api/auth/*",
+    "non-GET application operations except POST /api/listings",
+    "UI",
+    "external hosts"
+  ],
+  "limits": {
+    "active_rules": [
+      "40012",
+      "40018"
+    ],
+    "threads_per_host": 1,
+    "rule_minutes": 1,
+    "scan_minutes": 1
+  },
+  "limitations": [
+    "Read routes and POST /api/listings text fields only; not complete method coverage",
+    "No active scanning of registration, login, logout or session fields",
+    "Business ownership, concurrency and role changes are primarily verified by integration tests",
+    "No release verdict is inferred from alerts or successful execution"
+  ],
+  "redaction": "Exact runtime database password, test password and three session tokens removed; Bearer [REDACTED] replaced in reports/logs",
+  "finished_utc": "2026-12-07T10:42:13.280639+00:00",
+  "runs": [
+    {
+      "mode": "anon",
+      "started_utc": "2026-12-07T10:41:55.279345+00:00",
+      "finished_utc": "2026-12-07T10:42:04.480376+00:00",
+      "scanner_completed": true,
+      "requestor_status_expected": 401,
+      "requestor_count": 8,
+      "active_scan_id": "0",
+      "active_scan_status": [
+        {
+          "time": "2026-12-07T10:41:58.064501+00:00",
+          "percent": 0
+        },
+        {
+          "time": "2026-12-07T10:41:59.075294+00:00",
+          "percent": 30
+        },
+        {
+          "time": "2026-12-07T10:42:00.086149+00:00",
+          "percent": 69
+        },
+        {
+          "time": "2026-12-07T10:42:01.096878+00:00",
+          "percent": 96
+        },
+        {
+          "time": "2026-12-07T10:42:02.111470+00:00",
+          "percent": 100
+        }
+      ],
+      "active_rules": [
+        "40012",
+        "40018"
+      ],
+      "active_payload_messages": 48,
+      "active_payloads_exercised": true,
+      "passive_queue_remaining": 0,
+      "alerts_by_risk": {
+        "Low": 1
+      },
+      "alert_instances": 1,
+      "import_result": {
+        "importFile": []
+      },
+      "final_requestor_status": 401
+    },
+    {
+      "mode": "auth",
+      "started_utc": "2026-12-07T10:42:04.480790+00:00",
+      "finished_utc": "2026-12-07T10:42:13.280236+00:00",
+      "scanner_completed": true,
+      "requestor_status_expected": 200,
+      "requestor_count": 8,
+      "active_scan_id": "0",
+      "active_scan_status": [
+        {
+          "time": "2026-12-07T10:42:07.102848+00:00",
+          "percent": 0
+        },
+        {
+          "time": "2026-12-07T10:42:08.109341+00:00",
+          "percent": 34
+        },
+        {
+          "time": "2026-12-07T10:42:09.113644+00:00",
+          "percent": 73
+        },
+        {
+          "time": "2026-12-07T10:42:10.122166+00:00",
+          "percent": 100
+        }
+      ],
+      "active_rules": [
+        "40012",
+        "40018"
+      ],
+      "active_payload_messages": 36,
+      "active_payloads_exercised": true,
+      "passive_queue_remaining": 0,
+      "alerts_by_risk": {
+        "Low": 9
+      },
+      "alert_instances": 9,
+      "import_result": {
+        "importFile": []
+      },
+      "final_requestor_status": 200
+    }
+  ]
+}

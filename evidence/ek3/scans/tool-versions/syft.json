@@ -1,0 +1,11 @@
+{
+ "application": "syft",
+ "buildDate": "2026-11-09T14:36:35Z",
+ "compiler": "gc",
+ "gitCommit": "a0c0d3890a9d79421c403e8fcadec50a2e55bf21",
+ "gitDescription": "v1.57.1",
+ "goVersion": "go1.27.3",
+ "platform": "linux/arm64",
+ "schemaVersion": "16.1.13",
+ "version": "1.57.1"
+}

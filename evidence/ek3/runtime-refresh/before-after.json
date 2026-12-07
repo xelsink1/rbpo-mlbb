@@ -1,0 +1,154 @@
+{
+  "before": {
+    "report": "../scans/runtime-image-scan.json",
+    "records": 115,
+    "unique_advisory_ids": 75,
+    "by_severity": {
+      "HIGH": 16,
+      "MEDIUM": 91,
+      "LOW": 6,
+      "CRITICAL": 2
+    },
+    "created_at": "2026-12-07T09:16:18.185137656Z"
+  },
+  "after": {
+    "report": "scans/runtime-image-scan.json",
+    "records": 63,
+    "unique_advisory_ids": 34,
+    "by_severity": {
+      "MEDIUM": 58,
+      "LOW": 5
+    },
+    "created_at": "2026-12-07T10:40:29.066776267Z"
+  },
+  "same_trivy_database_updated_at": true,
+  "removed_critical_high": [
+    {
+      "PkgName": "apt",
+      "InstalledVersion": "2.8.3",
+      "VulnerabilityID": "CVE-2026-109518",
+      "Severity": "HIGH",
+      "FixedVersion": "2.8.4ubuntu0.1"
+    },
+    {
+      "PkgName": "libapt-pkg6.0t64",
+      "InstalledVersion": "2.8.3",
+      "VulnerabilityID": "CVE-2026-109518",
+      "Severity": "HIGH",
+      "FixedVersion": "2.8.4ubuntu0.1"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-70188",
+      "Severity": "CRITICAL",
+      "FixedVersion": "11.0.0-rc.2, 8.0.32, 10.0.13, 9.0.21"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-88092",
+      "Severity": "CRITICAL",
+      "FixedVersion": "8.0.32, 10.0.13, 11.0.0-rc.2, 9.0.21"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-114146",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.34, 9.0.23, 10.0.15, 11.0.0"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-114147",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.34, 9.0.23, 10.0.15, 11.0.0"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-114149",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.34, 9.0.23, 10.0.15, 11.0.0"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-70175",
+      "Severity": "HIGH",
+      "FixedVersion": "9.0.21, 10.0.13, 8.0.32"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-70181",
+      "Severity": "HIGH",
+      "FixedVersion": "9.0.21, 10.0.13, 8.0.32"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-70183",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.32, 10.0.13, 9.0.21, 11.0.0-rc.2"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-70186",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.32, 10.0.13, 9.0.21"
+    },
+    {
+      "PkgName": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-96236",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.32, 11.0.0-rc.2, 10.0.13, 9.0.21"
+    },
+    {
+      "PkgName": "Microsoft.NETCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-58280",
+      "Severity": "HIGH",
+      "FixedVersion": "9.0.21, 8.0.32, 10.0.13, 11.0.0-rc.2"
+    },
+    {
+      "PkgName": "Microsoft.NETCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-69651",
+      "Severity": "HIGH",
+      "FixedVersion": "9.0.21, 11.0.0-rc.2, 10.0.13, 8.0.32"
+    },
+    {
+      "PkgName": "Microsoft.NETCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-96225",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.32, 10.0.13, 11.0.0-rc.2, 9.0.21"
+    },
+    {
+      "PkgName": "Microsoft.NETCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-96231",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.32, 10.0.13, 9.0.21, 11.0.0-rc.2"
+    },
+    {
+      "PkgName": "Microsoft.NETCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "CVE-2026-96233",
+      "Severity": "HIGH",
+      "FixedVersion": "10.0.13, 11.0.0-rc.2, 9.0.21, 8.0.32"
+    },
+    {
+      "PkgName": "Microsoft.NETCore.App.Runtime.linux-arm64",
+      "InstalledVersion": "10.0.12",
+      "VulnerabilityID": "GHSA-p3jp-9v83-76w9",
+      "Severity": "HIGH",
+      "FixedVersion": "8.0.33, 9.0.22, 10.0.14, 11.0.0-rc.3.26522.148"
+    }
+  ],
+  "remaining_critical_high": []
+}

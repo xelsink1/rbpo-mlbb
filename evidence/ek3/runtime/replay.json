@@ -1,0 +1,144 @@
+{
+  "completed": true,
+  "started_utc": "2026-12-07T09:42:55.655602+00:00",
+  "finished_utc": "2026-12-07T09:43:04.254173+00:00",
+  "image": "wisedubs-ek3:7bd1abe",
+  "image_id": "sha256:73e551d161bf77dd3294216def503e11585e991c686b7df4af3aa978e3c59b17",
+  "scope": "explicit functional and lifecycle checks listed below",
+  "checks_count": 33,
+  "checks": [
+    {
+      "check": "health",
+      "status": 200
+    },
+    {
+      "check": "guest_listings",
+      "status": 401
+    },
+    {
+      "check": "register_audit-author",
+      "status": 201
+    },
+    {
+      "check": "login_audit-author",
+      "status": 200
+    },
+    {
+      "check": "register_audit-recipient",
+      "status": 201
+    },
+    {
+      "check": "login_audit-recipient",
+      "status": 200
+    },
+    {
+      "check": "register_audit-admin",
+      "status": 201
+    },
+    {
+      "check": "login_audit-admin",
+      "status": 200
+    },
+    {
+      "check": "create_listing",
+      "status": 201
+    },
+    {
+      "check": "reserve_listing",
+      "status": 200
+    },
+    {
+      "check": "admin_listing_view",
+      "status": 200
+    },
+    {
+      "check": "cancel_first_reservation",
+      "status": 204
+    },
+    {
+      "check": "reserve_again",
+      "status": 200
+    },
+    {
+      "check": "old_reservation_cannot_cancel_new",
+      "status": 404
+    },
+    {
+      "check": "new_reservation_survives",
+      "status": 200
+    },
+    {
+      "check": "admin_create_room",
+      "status": 201
+    },
+    {
+      "check": "create_booking",
+      "status": 201
+    },
+    {
+      "check": "foreign_booking_denied",
+      "status": 404
+    },
+    {
+      "check": "public_availability",
+      "status": 200
+    },
+    {
+      "check": "move_booking",
+      "status": 200
+    },
+    {
+      "check": "cancel_booking",
+      "status": 204
+    },
+    {
+      "check": "own_history",
+      "status": 200
+    },
+    {
+      "check": "revoked_admin_role",
+      "status": 403
+    },
+    {
+      "check": "logout",
+      "status": 204
+    },
+    {
+      "check": "revoked_session",
+      "status": 401
+    },
+    {
+      "check": "ports",
+      "api_host": "127.0.0.1",
+      "database_published": false
+    },
+    {
+      "check": "database_stop",
+      "status": 503
+    },
+    {
+      "check": "database_recovery",
+      "status": 200
+    },
+    {
+      "check": "session_persisted_after_database_restart",
+      "status": 200
+    },
+    {
+      "check": "reservation_persisted_after_database_restart",
+      "status": 200
+    },
+    {
+      "check": "api_restart",
+      "status": 200
+    },
+    {
+      "check": "session_persisted_after_api_restart",
+      "status": 200
+    },
+    {
+      "check": "logout_persisted_after_restart",
+      "status": 401
+    }
+  ]
+}

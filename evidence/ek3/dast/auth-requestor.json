@@ -1,0 +1,138 @@
+[
+  {
+    "path": "/health",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "1",
+      "responseBody": "{\"status\":\"ready\"}",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 18\r\n\r\n",
+      "requestHeader": "GET http://app:8080/health HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "18",
+      "type": "15",
+      "timestamp": "1796635853665",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/listings",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "[{\"id\":\"447124db-210d-4ca0-a287-1ccc4b55244d\",\"authorId\":\"037c7701-203d-449c-882e-8b5048266789\",\"title\":\"DAST lamp\",\"description\":\"Disposable test object\",\"authorContact\":\"fictional-author\",\"meetingPlace\":\"Test lobby\",\"state\":\"reserved\",\"reservation\":{\"id\":\"06f806fb-aa55-49c2-8111-f5bc692305ae\",\"recipientId\":\"3570a0ac-f323-4fc3-afaf-c3aae9204c7f\",\"recipientName\":\"DAST recipient\",\"contact\":\"fictional-recipient\"}},{\"id\":\"d800dcd5-b291-46f8-b9b3-876211d9918a\",\"authorId\":\"037c7701-203d-449c-882e-8b5048266789\",\"title\":\"DAST scan object\",\"description\":\"Zaproxy alias impedit expedita quisquam pariatur exercitationem. Nemo rerum eveniet dolores rem quia dignissimos.\",\"authorContact\":\"fictional-contact\",\"meetingPlace\":\"Test lobby\",\"state\":\"available\"}]",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 753\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/listings HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "19",
+      "type": "15",
+      "timestamp": "1796635853670",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/listings/447124db-210d-4ca0-a287-1ccc4b55244d",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"id\":\"447124db-210d-4ca0-a287-1ccc4b55244d\",\"authorId\":\"037c7701-203d-449c-882e-8b5048266789\",\"title\":\"DAST lamp\",\"description\":\"Disposable test object\",\"authorContact\":\"fictional-author\",\"meetingPlace\":\"Test lobby\",\"state\":\"reserved\",\"reservation\":{\"id\":\"06f806fb-aa55-49c2-8111-f5bc692305ae\",\"recipientId\":\"3570a0ac-f323-4fc3-afaf-c3aae9204c7f\",\"recipientName\":\"DAST recipient\",\"contact\":\"fictional-recipient\"}}",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 414\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/listings/447124db-210d-4ca0-a287-1ccc4b55244d HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "20",
+      "type": "15",
+      "timestamp": "1796635853675",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/reservations/06f806fb-aa55-49c2-8111-f5bc692305ae",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"id\":\"447124db-210d-4ca0-a287-1ccc4b55244d\",\"authorId\":\"037c7701-203d-449c-882e-8b5048266789\",\"title\":\"DAST lamp\",\"description\":\"Disposable test object\",\"authorContact\":\"fictional-author\",\"meetingPlace\":\"Test lobby\",\"state\":\"reserved\",\"reservation\":{\"id\":\"06f806fb-aa55-49c2-8111-f5bc692305ae\",\"recipientId\":\"3570a0ac-f323-4fc3-afaf-c3aae9204c7f\",\"recipientName\":\"DAST recipient\",\"contact\":\"fictional-recipient\"}}",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 414\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/reservations/06f806fb-aa55-49c2-8111-f5bc692305ae HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "21",
+      "type": "15",
+      "timestamp": "1796635853680",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/rooms",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "[{\"id\":\"e37e0508-d22b-40ff-bb15-1405705da89e\",\"displayName\":\"DAST room\",\"building\":\"Test dorm\"}]",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 96\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/rooms HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "22",
+      "type": "15",
+      "timestamp": "1796635853684",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/rooms/e37e0508-d22b-40ff-bb15-1405705da89e/availability",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"id\":\"e37e0508-d22b-40ff-bb15-1405705da89e\",\"displayName\":\"DAST room\",\"building\":\"Test dorm\",\"occupancy\":[{\"startsAt\":\"2026-12-09T09:30:24.753444Z\",\"endsAt\":\"2026-12-09T10:30:24.753444Z\"}]}",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 190\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/rooms/e37e0508-d22b-40ff-bb15-1405705da89e/availability HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "23",
+      "type": "15",
+      "timestamp": "1796635853688",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/bookings/58557526-7a9b-4026-b868-7b4843c02f35",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"id\":\"58557526-7a9b-4026-b868-7b4843c02f35\",\"roomId\":\"e37e0508-d22b-40ff-bb15-1405705da89e\",\"roomName\":\"DAST room\",\"building\":\"Test dorm\",\"startsAt\":\"2026-12-09T09:30:24.753444Z\",\"endsAt\":\"2026-12-09T10:30:24.753444Z\",\"purpose\":\"Disposable test booking\",\"cancelledAt\":null}",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 274\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/bookings/58557526-7a9b-4026-b868-7b4843c02f35 HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "24",
+      "type": "15",
+      "timestamp": "1796635853693",
+      "tags": []
+    }
+  },
+  {
+    "path": "/api/me/bookings",
+    "status": 200,
+    "message": {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "[{\"id\":\"58557526-7a9b-4026-b868-7b4843c02f35\",\"roomId\":\"e37e0508-d22b-40ff-bb15-1405705da89e\",\"roomName\":\"DAST room\",\"building\":\"Test dorm\",\"startsAt\":\"2026-12-09T09:30:24.753444Z\",\"endsAt\":\"2026-12-09T10:30:24.753444Z\",\"purpose\":\"Disposable test booking\",\"cancelledAt\":null}]",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200 OK\r\nConnection: close\r\nContent-Type: application/json; charset=utf-8\r\nDate: Mon, 07 Dec 2026 09:30:52 GMT\r\nServer: Kestrel\r\nCache-Control: no-store\r\ncontent-length: 276\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/me/bookings HTTP/1.1\r\nHost: app:8080\r\nAccept: application/json\r\nConnection: close\r\nAuthorization: Bearer [REDACTED]\r\n\r\n",
+      "id": "25",
+      "type": "15",
+      "timestamp": "1796635853698",
+      "tags": []
+    }
+  }
+]

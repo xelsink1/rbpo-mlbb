@@ -1,0 +1,26 @@
+name: wisedubs-ek3-dast
+services:
+  app:
+    image: wisedubs-ek3:7bd1abe
+    environment:
+      DB_PASSWORD: "${DAST_DB_PASSWORD:?Set a disposable database password}"
+    ports:
+      - "127.0.0.1:18083:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: postgres:17.11-bookworm@sha256:639ab7ceb90e13123085b741fb31ef493fba25463002f6da665352e7b534b652
+    environment:
+      POSTGRES_DB: wisedubs
+      POSTGRES_USER: wisedubs
+      POSTGRES_PASSWORD: "${DAST_DB_PASSWORD:?Set a disposable database password}"
+    volumes:
+      - dast-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "wisedubs", "-d", "wisedubs"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  dast-db:

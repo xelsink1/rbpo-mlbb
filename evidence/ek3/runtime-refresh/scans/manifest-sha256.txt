@@ -1,0 +1,4 @@
+78e52ed7c335aff08c1ebe99d7ef2fb9f818541c4e86eafdfb875abca695d763  src/WiseDubs.Api/WiseDubs.Api.csproj
+3fad66c6b0501278ed705539cd024cbc03d0ae18a78d2d59c01dcc2389ffa527  src/WiseDubs.Api/packages.lock.json
+b3aae511859bcd861b277815c4aa3016ff8f3fa1bc86c3fcd47fb686e87fd040  tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj
+dedcb2230693e45fb0297b3d8d93086913bf90a0b1bc204f1040d6988b7b1a9c  tests/WiseDubs.Api.Tests/packages.lock.json

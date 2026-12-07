@@ -1,0 +1,45 @@
+{
+  "mode": "anon",
+  "started_utc": "2026-12-07T09:30:44.116147+00:00",
+  "finished_utc": "2026-12-07T09:30:53.192474+00:00",
+  "scanner_completed": true,
+  "requestor_status_expected": 401,
+  "requestor_count": 8,
+  "active_scan_id": "0",
+  "active_scan_status": [
+    {
+      "time": "2026-12-07T09:30:46.866465+00:00",
+      "percent": 0
+    },
+    {
+      "time": "2026-12-07T09:30:47.877669+00:00",
+      "percent": 23
+    },
+    {
+      "time": "2026-12-07T09:30:48.881334+00:00",
+      "percent": 61
+    },
+    {
+      "time": "2026-12-07T09:30:49.890018+00:00",
+      "percent": 84
+    },
+    {
+      "time": "2026-12-07T09:30:50.900434+00:00",
+      "percent": 100
+    }
+  ],
+  "active_rules": [
+    "40012",
+    "40018"
+  ],
+  "active_payload_messages": 48,
+  "passive_queue_remaining": 0,
+  "alerts_by_risk": {
+    "Low": 1
+  },
+  "alert_instances": 1,
+  "import_result": {
+    "importFile": []
+  },
+  "final_requestor_status": 401
+}

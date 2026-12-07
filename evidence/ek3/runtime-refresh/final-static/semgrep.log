@@ -1,0 +1,19 @@
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 22 files with 27 Code rules:
+  Scanning 18 files with 27 csharp rules.
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 0 (0 blocking)
+ • Rules run: 27
+ • Targets scanned: 18
+ • Parsed lines: ~100.0%
+ • No ignore information available
+Ran 27 rules on 18 files: 0 findings.

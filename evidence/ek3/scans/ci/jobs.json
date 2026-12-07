@@ -1,0 +1,225 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 146510258996,
+      "run_id": 47784208206,
+      "workflow_name": "ci",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/runs/47784208206",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOUdoavM8AAAAiHLEjNA",
+      "head_sha": "7bd1abef3ff4c6013957a3531ef83f7ac8095ca8",
+      "url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/actions/jobs/146510258996",
+      "html_url": "https://github.com/xelsink1/rbpo-mlbb/actions/runs/47784208206/job/146510258996",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T08:51:12Z",
+      "started_at": "2026-12-07T08:51:14Z",
+      "completed_at": "2026-12-07T08:53:18Z",
+      "name": "verify",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-07T08:51:15Z",
+          "completed_at": "2026-12-07T08:51:18Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-07T08:51:18Z",
+          "completed_at": "2026-12-07T08:51:26Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-07T08:51:26Z",
+          "completed_at": "2026-12-07T08:51:27Z"
+        },
+        {
+          "name": "Run actions/setup-dotnet@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-07T08:51:27Z",
+          "completed_at": "2026-12-07T08:51:28Z"
+        },
+        {
+          "name": "Run dotnet restore src/WiseDubs.Api/WiseDubs.Api.csproj --locked-mode",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-07T08:51:28Z",
+          "completed_at": "2026-12-07T08:51:35Z"
+        },
+        {
+          "name": "Run dotnet restore tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --locked-mode",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-07T08:51:35Z",
+          "completed_at": "2026-12-07T08:51:36Z"
+        },
+        {
+          "name": "Run dotnet build WiseDubs.sln --no-restore -c Release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-07T08:51:36Z",
+          "completed_at": "2026-12-07T08:51:47Z"
+        },
+        {
+          "name": "Run dotnet test tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --no-build -c Release --logger \"trx;LogFileName=tests.trx\" --results-directory artifacts/tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-07T08:51:47Z",
+          "completed_at": "2026-12-07T08:52:08Z"
+        },
+        {
+          "name": "Run echo \"${GITHUB_SHA}\" > artifacts/tests/commit.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-07T08:52:08Z",
+          "completed_at": "2026-12-07T08:52:08Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-07T08:52:08Z",
+          "completed_at": "2026-12-07T08:52:09Z"
+        },
+        {
+          "name": "Run sh scripts/check-security.sh",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-07T08:52:09Z",
+          "completed_at": "2026-12-07T08:52:24Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-07T08:52:24Z",
+          "completed_at": "2026-12-07T08:52:25Z"
+        },
+        {
+          "name": "Run docker build -t wisedubs-api:7bd1abef3ff4c6013957a3531ef83f7ac8095ca8 .",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-07T08:52:25Z",
+          "completed_at": "2026-12-07T08:52:42Z"
+        },
+        {
+          "name": "Run echo \"wisedubs-api:7bd1abef3ff4c6013957a3531ef83f7ac8095ca8\" > artifacts/image-ref.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-07T08:52:42Z",
+          "completed_at": "2026-12-07T08:52:42Z"
+        },
+        {
+          "name": "Dependency SCA of repository manifests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-07T08:52:42Z",
+          "completed_at": "2026-12-07T08:52:49Z"
+        },
+        {
+          "name": "Runtime image scan",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-07T08:52:49Z",
+          "completed_at": "2026-12-07T08:52:57Z"
+        },
+        {
+          "name": "SBOM of runtime image",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-07T08:52:57Z",
+          "completed_at": "2026-12-07T08:53:06Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-07T08:53:06Z",
+          "completed_at": "2026-12-07T08:53:07Z"
+        },
+        {
+          "name": "Post Runtime image scan",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-07T08:53:07Z",
+          "completed_at": "2026-12-07T08:53:11Z"
+        },
+        {
+          "name": "Post Dependency SCA of repository manifests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-07T08:53:11Z",
+          "completed_at": "2026-12-07T08:53:14Z"
+        },
+        {
+          "name": "Post Run actions/setup-dotnet@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-12-07T08:53:14Z",
+          "completed_at": "2026-12-07T08:53:14Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 35,
+          "started_at": "2026-12-07T08:53:14Z",
+          "completed_at": "2026-12-07T08:53:14Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-07T08:53:14Z",
+          "completed_at": "2026-12-07T08:53:17Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-07T08:53:17Z",
+          "completed_at": "2026-12-07T08:53:17Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/xelsink1/rbpo-mlbb/check-runs/146510258996",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000023,
+      "runner_name": "GitHub Actions 1000000023",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "comparison_key": [
+    "package",
+    "installed_version",
+    "vulnerability_id"
+  ],
+  "image_records": 63,
+  "sbom_records": 8,
+  "common": 8,
+  "image_only": [
+    {
+      "package": "bsdutils",
+      "installed_version": "1:2.39.3-9ubuntu6.6",
+      "vulnerability_id": "CVE-2026-76642",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-102010",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-114690",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-114691",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-115455",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-115456",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "gcc-14-base",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-125709",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "gpgv",
+      "installed_version": "2.4.4-2ubuntu17.6",
+      "vulnerability_id": "CVE-2026-105712",
+      "severity": "LOW"
+    },
+    {
+      "package": "libblkid1",
+      "installed_version": "2.39.3-9ubuntu6.6",
+      "vulnerability_id": "CVE-2026-76642",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc-bin",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-100290",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc-bin",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-115819",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc-bin",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-121757",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc-bin",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-121758",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc-bin",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-124024",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc-bin",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-126765",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc6",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-100290",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc6",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-115819",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc6",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-121757",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc6",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-121758",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc6",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-124024",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libc6",
+      "installed_version": "2.39-0ubuntu8.12",
+      "vulnerability_id": "CVE-2026-126765",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-102010",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-114690",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-114691",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-115455",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-115456",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgcc-s1",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-125709",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgnutls30t64",
+      "installed_version": "3.8.3-1.1ubuntu3.6",
+      "vulnerability_id": "CVE-2026-127039",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgnutls30t64",
+      "installed_version": "3.8.3-1.1ubuntu3.6",
+      "vulnerability_id": "CVE-2026-127040",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgnutls30t64",
+      "installed_version": "3.8.3-1.1ubuntu3.6",
+      "vulnerability_id": "CVE-2026-67693",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgnutls30t64",
+      "installed_version": "3.8.3-1.1ubuntu3.6",
+      "vulnerability_id": "CVE-2026-88647",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgnutls30t64",
+      "installed_version": "3.8.3-1.1ubuntu3.6",
+      "vulnerability_id": "CVE-2026-88648",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgnutls30t64",
+      "installed_version": "3.8.3-1.1ubuntu3.6",
+      "vulnerability_id": "CVE-2026-95184",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libgnutls30t64",
+      "installed_version": "3.8.3-1.1ubuntu3.6",
+      "vulnerability_id": "CVE-2026-95210",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libicu74",
+      "installed_version": "74.2-1ubuntu3.2",
+      "vulnerability_id": "CVE-2026-137326",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libmount1",
+      "installed_version": "2.39.3-9ubuntu6.6",
+      "vulnerability_id": "CVE-2026-76642",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libsmartcols1",
+      "installed_version": "2.39.3-9ubuntu6.6",
+      "vulnerability_id": "CVE-2026-76642",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libssl3t64",
+      "installed_version": "3.0.13-0ubuntu3.18",
+      "vulnerability_id": "CVE-2026-121481",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libssl3t64",
+      "installed_version": "3.0.13-0ubuntu3.18",
+      "vulnerability_id": "CVE-2026-95690",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-102010",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-114690",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-114691",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-115455",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-115456",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libstdc++6",
+      "installed_version": "14.2.0-4ubuntu2~24.04.1",
+      "vulnerability_id": "CVE-2026-125709",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libsystemd0",
+      "installed_version": "255.4-1ubuntu8.19",
+      "vulnerability_id": "CVE-2026-121876",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libsystemd0",
+      "installed_version": "255.4-1ubuntu8.19",
+      "vulnerability_id": "CVE-2026-40228",
+      "severity": "LOW"
+    },
+    {
+      "package": "libudev1",
+      "installed_version": "255.4-1ubuntu8.19",
+      "vulnerability_id": "CVE-2026-121876",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libudev1",
+      "installed_version": "255.4-1ubuntu8.19",
+      "vulnerability_id": "CVE-2026-40228",
+      "severity": "LOW"
+    },
+    {
+      "package": "libuuid1",
+      "installed_version": "2.39.3-9ubuntu6.6",
+      "vulnerability_id": "CVE-2026-76642",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "libzstd1",
+      "installed_version": "1.5.5+dfsg2-2build1.1",
+      "vulnerability_id": "CVE-2026-124851",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "login",
+      "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+      "vulnerability_id": "CVE-2024-56433",
+      "severity": "LOW"
+    },
+    {
+      "package": "mount",
+      "installed_version": "2.39.3-9ubuntu6.6",
+      "vulnerability_id": "CVE-2026-76642",
+      "severity": "MEDIUM"
+    },
+    {
+      "package": "passwd",
+      "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+      "vulnerability_id": "CVE-2024-56433",
+      "severity": "LOW"
+    },
+    {
+      "package": "perl-base",
+      "installed_version": "5.38.2-3.2ubuntu0.7",
+      "vulnerability_id": "CVE-2026-40558",
+      "severity": "MEDIUM"
+    }
+  ],
+  "sbom_only": []
+}
