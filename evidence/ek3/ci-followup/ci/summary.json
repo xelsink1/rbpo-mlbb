@@ -1,0 +1,274 @@
+{
+  "checked_at_utc": "2026-12-07T15:12:40.896505+00:00",
+  "head_sha": "74dbccdc7e1827635987865417b0269bed34d5e0",
+  "run_id": 47850563965,
+  "run_url": "https://github.com/xelsink1/rbpo-mlbb/actions/runs/47850563965",
+  "conclusion": "success",
+  "tests": {
+    "report": "tests.trx",
+    "counters": {
+      "total": 79,
+      "executed": 79,
+      "passed": 79,
+      "failed": 0,
+      "error": 0,
+      "timeout": 0,
+      "aborted": 0,
+      "inconclusive": 0,
+      "passedButRunAborted": 0,
+      "notRunnable": 0,
+      "notExecuted": 0,
+      "disconnected": 0,
+      "warning": 0,
+      "completed": 0,
+      "inProgress": 0,
+      "pending": 0
+    }
+  },
+  "jobs": [
+    {
+      "id": 146737826086,
+      "html_url": "https://github.com/xelsink1/rbpo-mlbb/actions/runs/47850563965/job/146737826086",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:09:34Z",
+          "completed_at": "2026-12-07T15:09:36Z"
+        },
+        {
+          "number": 2,
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:09:36Z",
+          "completed_at": "2026-12-07T15:09:48Z"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:09:48Z",
+          "completed_at": "2026-12-07T15:09:50Z"
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-dotnet@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:09:50Z",
+          "completed_at": "2026-12-07T15:09:51Z"
+        },
+        {
+          "number": 5,
+          "name": "Run dotnet restore src/WiseDubs.Api/WiseDubs.Api.csproj --locked-mode",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:09:51Z",
+          "completed_at": "2026-12-07T15:10:01Z"
+        },
+        {
+          "number": 6,
+          "name": "Run dotnet restore tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --locked-mode",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:10:01Z",
+          "completed_at": "2026-12-07T15:10:03Z"
+        },
+        {
+          "number": 7,
+          "name": "Run dotnet build WiseDubs.sln --no-restore -c Release",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:10:03Z",
+          "completed_at": "2026-12-07T15:10:14Z"
+        },
+        {
+          "number": 8,
+          "name": "Run dotnet test tests/WiseDubs.Api.Tests/WiseDubs.Api.Tests.csproj --no-build -c Release --logger \"trx;LogFileName=tests.trx\" --results-directory artifacts/tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:10:14Z",
+          "completed_at": "2026-12-07T15:10:35Z"
+        },
+        {
+          "number": 9,
+          "name": "Run echo \"${GITHUB_SHA}\" > artifacts/tests/commit.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:10:35Z",
+          "completed_at": "2026-12-07T15:10:35Z"
+        },
+        {
+          "number": 10,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:10:35Z",
+          "completed_at": "2026-12-07T15:10:36Z"
+        },
+        {
+          "number": 11,
+          "name": "Run sh scripts/check-security.sh",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:10:36Z",
+          "completed_at": "2026-12-07T15:11:01Z"
+        },
+        {
+          "number": 12,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:01Z",
+          "completed_at": "2026-12-07T15:11:02Z"
+        },
+        {
+          "number": 13,
+          "name": "Run docker build -t wisedubs-api:HEAD_SHA .",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:02Z",
+          "completed_at": "2026-12-07T15:11:25Z"
+        },
+        {
+          "number": 14,
+          "name": "Run echo \"wisedubs-api:HEAD_SHA\" > artifacts/image-ref.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:25Z",
+          "completed_at": "2026-12-07T15:11:25Z"
+        },
+        {
+          "number": 15,
+          "name": "Dependency SCA of repository manifests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:25Z",
+          "completed_at": "2026-12-07T15:11:30Z"
+        },
+        {
+          "number": 16,
+          "name": "Runtime image scan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:30Z",
+          "completed_at": "2026-12-07T15:11:40Z"
+        },
+        {
+          "number": 17,
+          "name": "SBOM of runtime image",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:40Z",
+          "completed_at": "2026-12-07T15:11:48Z"
+        },
+        {
+          "number": 18,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:48Z",
+          "completed_at": "2026-12-07T15:11:49Z"
+        },
+        {
+          "number": 32,
+          "name": "Post Runtime image scan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:49Z",
+          "completed_at": "2026-12-07T15:11:49Z"
+        },
+        {
+          "number": 33,
+          "name": "Post Dependency SCA of repository manifests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:49Z",
+          "completed_at": "2026-12-07T15:11:49Z"
+        },
+        {
+          "number": 34,
+          "name": "Post Run actions/setup-dotnet@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:49Z",
+          "completed_at": "2026-12-07T15:11:49Z"
+        },
+        {
+          "number": 35,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:49Z",
+          "completed_at": "2026-12-07T15:11:49Z"
+        },
+        {
+          "number": 36,
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:49Z",
+          "completed_at": "2026-12-07T15:11:55Z"
+        },
+        {
+          "number": 37,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-07T15:11:55Z",
+          "completed_at": "2026-12-07T15:11:55Z"
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16074525228,
+      "name": "sbom-image-74dbccdc7e1827635987865417b0269bed34d5e0.cdx.json",
+      "size_in_bytes": 319677,
+      "expired": false
+    },
+    {
+      "id": 16073117213,
+      "name": "sca-sbom-74dbccdc7e1827635987865417b0269bed34d5e0",
+      "size_in_bytes": 75871,
+      "expired": false
+    },
+    {
+      "id": 16073117041,
+      "name": "test-results-74dbccdc7e1827635987865417b0269bed34d5e0",
+      "size_in_bytes": 16559,
+      "expired": false
+    },
+    {
+      "id": 16072303876,
+      "name": "security-reports-74dbccdc7e1827635987865417b0269bed34d5e0",
+      "size_in_bytes": 4723,
+      "expired": false
+    }
+  ],
+  "normalization": "Known head SHA in command step names is represented as HEAD_SHA; all status/timing fields are copied from the public API. Only the test TRX was downloaded, via nightly.link. SCA/image/SBOM ZIPs not downloaded.",
+  "source_responses_sha256": [
+    {
+      "endpoint": "run",
+      "sha256": "90482298b5aabb29cc0cba216b46946a94c31fa8e0adc156aae57c3418372a07"
+    },
+    {
+      "endpoint": "jobs",
+      "sha256": "5690f7b0ff389ca1a03340f6f92d797d4a4054b399f338d93d4e25d7c9cc6c0a"
+    },
+    {
+      "endpoint": "artifacts",
+      "sha256": "5ae6a53948f6cfc1ae6dc04487fa23eba7b29ced4cef566f347fb4a64906aa83"
+    }
+  ],
+  "limitations": [
+    "Remote runner image is separate from the locally tested Linux ARM64 image.",
+    "A successful scanner step does not establish zero vulnerabilities; local raw component reports remain the basis of the recorded local release scope."
+  ]
+}

@@ -148,11 +148,27 @@
     "metadata": "../runtime-refresh/run-info.json",
     "reason": "Production build inputs and image ID unchanged; prior runtime/SCA/SBOM/image/DAST results remain applicable. Updated test source gets its own fresh test and static results."
   },
-  "ci_retest": "Will run for the published test fix; original failed run retained above.",
+  "ci_retest": {
+    "head_sha": "74dbccdc7e1827635987865417b0269bed34d5e0",
+    "run_url": "https://github.com/xelsink1/rbpo-mlbb/actions/runs/47850563965",
+    "conclusion": "success",
+    "metadata": "ci/summary.json",
+    "test_report": "ci/tests.trx",
+    "passed": 79,
+    "failed": 0
+  },
   "raw_sha256": [
     {
       "file": "before-ci.trx",
       "sha256": "c7807bbba11fad6afae0047ae5e77c05bb548f83f2d5a31ecf03d84d86f3d803"
+    },
+    {
+      "file": "ci/summary.json",
+      "sha256": "d096d59616cacc7214b92a011f8fd9d8f6f685e3cff210be96733e2658daa490"
+    },
+    {
+      "file": "ci/tests.trx",
+      "sha256": "2643cb8d0cc340293dc0b705bf985947cd26efd2aada70c195b168ec7cce0d63"
     },
     {
       "file": "static/gitleaks-files.json",
