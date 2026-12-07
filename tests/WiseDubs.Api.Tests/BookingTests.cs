@@ -109,6 +109,20 @@ public sealed class BookingTests : IAsyncLifetime
     }
 
     [Fact]
+    public async Task DateWithoutTimezoneIsRejected()
+    {
+        using var user = Client();
+        Bearer(user, await RegisteredToken(user, "timezone@example.test"));
+        var roomId = Guid.NewGuid();
+        await SeedRoomAsync(roomId);
+
+        using var response = await user.PostAsJsonAsync("/api/bookings",
+            NewBooking(roomId.ToString(), "31-December-2027 10:00"));
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+    }
+
+    [Fact]
     public async Task CreateValidatesFieldsAndPastStart()
     {
         using var user = Client();

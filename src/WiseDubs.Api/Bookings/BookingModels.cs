@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.Text.RegularExpressions;
 
 namespace WiseDubs.Api.Bookings;
 
@@ -57,8 +58,7 @@ internal static class BookingText
     }
 
     private static bool HasZone(string value) =>
-        value.EndsWith("Z", StringComparison.OrdinalIgnoreCase)
-        || value.LastIndexOf('+') > 9 || value.LastIndexOf('-') > 9;
+        Regex.IsMatch(value, @"(?:[zZ]|[+-][0-9]{2}:[0-9]{2})\z");
 }
 
 public record RoomResponse(Guid Id, string DisplayName, string Building);
