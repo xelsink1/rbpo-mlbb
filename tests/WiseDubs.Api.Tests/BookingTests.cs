@@ -487,17 +487,18 @@ public sealed class BookingTests : IAsyncLifetime
     {
         using var user = Client();
         Bearer(user, await RegisteredToken(user, "member@example.test"));
+        var day = DateTime.UtcNow.Date.AddDays(1);
         var roomId = Guid.NewGuid();
         await SeedRoomAsync(roomId);
 
         using var first = await user.PostAsJsonAsync("/api/bookings",
-            NewBooking(roomId.ToString(), Iso(Utc(60))));
+            NewBooking(roomId.ToString(), Iso(day.AddHours(6))));
         Assert.Equal(HttpStatusCode.Created, first.StatusCode);
         var bookingId = (await Body(first)).GetProperty("id").GetString()!;
         Assert.Equal(HttpStatusCode.Created,
-            (await user.PostAsJsonAsync("/api/bookings", NewBooking(roomId.ToString(), Iso(Utc(180))))).StatusCode);
+            (await user.PostAsJsonAsync("/api/bookings", NewBooking(roomId.ToString(), Iso(day.AddHours(8))))).StatusCode);
         Assert.Equal(HttpStatusCode.Created,
-            (await user.PostAsJsonAsync("/api/bookings", NewBooking(roomId.ToString(), Iso(Utc(300))))).StatusCode);
+            (await user.PostAsJsonAsync("/api/bookings", NewBooking(roomId.ToString(), Iso(day.AddHours(10))))).StatusCode);
 
         Assert.Equal(HttpStatusCode.NoContent, (await user.DeleteAsync($"/api/bookings/{bookingId}")).StatusCode);
         var cancelledOnce = await Scalar<DateTime>(
@@ -507,14 +508,14 @@ public sealed class BookingTests : IAsyncLifetime
             await Scalar<DateTime>($"SELECT cancelled_at FROM bookings WHERE id = '{bookingId}'"));
 
         using var rebooked = await user.PostAsJsonAsync("/api/bookings",
-            NewBooking(roomId.ToString(), Iso(Utc(60))));
+            NewBooking(roomId.ToString(), Iso(day.AddHours(6))));
         Assert.Equal(HttpStatusCode.Created, rebooked.StatusCode);
         var duplicate = await user.PostAsJsonAsync("/api/bookings",
-            NewBooking(roomId.ToString(), Iso(Utc(60))));
+            NewBooking(roomId.ToString(), Iso(day.AddHours(6))));
         Assert.Equal(HttpStatusCode.Conflict, duplicate.StatusCode);
         Assert.Equal("interval_conflict", (await Body(duplicate)).GetProperty("error").GetString());
         var beyondQuota = await user.PostAsJsonAsync("/api/bookings",
-            NewBooking(roomId.ToString(), Iso(Utc(420))));
+            NewBooking(roomId.ToString(), Iso(day.AddHours(12))));
         Assert.Equal(HttpStatusCode.Conflict, beyondQuota.StatusCode);
         Assert.Equal("quota_exceeded", (await Body(beyondQuota)).GetProperty("error").GetString());
     }

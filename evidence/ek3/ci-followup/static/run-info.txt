@@ -1,0 +1,13 @@
+base_commit=b5e8b227885925c80cb9e101fec5509bc0624632
+source_directory=/Users/xelsinki/rbpo-mlbb-ek3/artifacts/publishable-1k1qov5c
+source_state=working-tree-snapshot
+history_scope=all reachable refs in the available local repository
+semgrep_image=semgrep/semgrep:1.175.0
+gitleaks_image=zricethezav/gitleaks:v8.30.1
+started_at=2026-12-07T15:07:33Z
+semgrep_exit_code=0
+gitleaks_files_exit_code=0
+gitleaks_history_exit_code=0
+sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796 ["semgrep/semgrep@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796"]
+sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f ["zricethezav/gitleaks@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f"]
+finished_at=2026-12-07T15:07:39Z
